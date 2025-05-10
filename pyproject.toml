@@ -8,6 +8,7 @@ dependencies = [
     "fake>=0.8",
     "faker>=37.1.0",
     "fastapi>=0.115.12",
+    "loguru>=0.7.3",
     "pandas>=2.2.3",
     "pydantic-settings>=2.9.1",
     "requests>=2.32.3",
