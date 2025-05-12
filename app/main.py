@@ -10,7 +10,7 @@ def generate_address():
     old_add = fake.address()
     new_add = old_add.replace(' ', '^')
     add1 = new_add.replace('\\n', '^')
-    address = new_add.replace(',', '')
+    address = add1.replace(',', '')
     return address
 
 def hl7_header():
@@ -27,7 +27,7 @@ def hl7_header():
     processing_id = 'D||'
     version_id = '2.5||'
     header_data = header + encoding + sending_app + sending_fac + receiving_app + receiving_fac + \
-    datetimestamp +  "||" + security + message_type + message_control_id + processing_id + version_id 
+    datetimestamp +  "||" + security + message_type + message_control_id + processing_id + version_id
     print(header_data)
 
 def event_type():
@@ -69,7 +69,7 @@ def patient_ident(address):
     identification = set_id + patient_id + patient_id_list + alt_patient_id + \
     new_pn + mother_maiden_name + dob + patient_sex + alias + race + \
     patient_address + county_code + home_phone + bus_phone + prim_lang + \
-    marital_status + religion + account_number 
+    marital_status + religion + account_number
     print(identification)
 
 
