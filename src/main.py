@@ -3,9 +3,9 @@ import datetime
 from faker import Faker
 
 Faker.seed()
-# fake = Faker()
+fake = Faker()
 
-def generate_address(fake: Faker) -> str:
+def generate_address() -> str:
     # Generating random addresses for random HL7 data
     old_add = fake.address()
     new_add = old_add.replace(' ', '^')
