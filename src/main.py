@@ -28,7 +28,7 @@ def hl7_header():
     version_id = '2.5||'
     header_data = header + encoding + sending_app + sending_fac + receiving_app + receiving_fac + \
     datetimestamp +  "||" + security + message_type + message_control_id + processing_id + version_id
-    print(header_data)
+    return header_data
 
 def event_type():
     event_type_code = 'EVN||'
@@ -39,7 +39,7 @@ def event_type():
     event_datetime = datetime.datetime.now().strftime('%Y%m%d%H%M%S')
     event_data = event_type_code + recorded_datetime + planned_event + \
     event_reason_code + operator_id + event_datetime
-    print(event_data)
+    return event_data
 
 def patient_ident(address):
     sex = ['M', 'F', 'N']
@@ -70,13 +70,25 @@ def patient_ident(address):
     new_pn + mother_maiden_name + dob + patient_sex + alias + race + \
     patient_address + county_code + home_phone + bus_phone + prim_lang + \
     marital_status + religion + account_number
-    print(identification)
+    return identification
 
 
 
 if __name__ == "__main__":
-    add = generate_address()
-    hl7_header()
-    event_type()
-    patient_ident(add)
+    number = random.randint(1, 999)
+    output = open('data/hl7-testdata-' + str(number) + '.txt', 'w+')
+    count = 0
+    while count <= number:
+        add = generate_address()
+        header = hl7_header()
+        event = event_type()
+        patient = patient_ident(add)
+        output.write(header)
+        output.write("\n")
+        output.write(event)
+        output.write("\n")
+        output.write(patient)
+        output.write("\n\n")
+
+        count += 1
 
