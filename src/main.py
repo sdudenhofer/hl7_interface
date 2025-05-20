@@ -89,6 +89,5 @@ if __name__ == "__main__":
         output.write("\n")
         output.write(patient)
         output.write("\n\n")
-
         count += 1
 
