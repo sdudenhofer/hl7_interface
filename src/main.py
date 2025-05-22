@@ -1,9 +1,12 @@
 import random
 import datetime
 from faker import Faker
+import string
 
 Faker.seed()
 fake = Faker()
+
+seperator = '||'
 
 def generate_address() -> str:
     # Generating random addresses for random HL7 data
@@ -15,19 +18,25 @@ def generate_address() -> str:
 
 def hl7_header():
     datetimestamp = datetime.datetime.now().strftime('%Y%m%d%H%M%S')
-    header = 'MSH||'
-    encoding = '^~|&||'
-    sending_app = 'EPIC||'
-    sending_fac = 'EPICADT||'
-    receiving_app = 'SMS||'
-    receiving_fac = 'SMSADT||'
-    security = 'SDUDENHOFER||'
-    message_type = 'ADT^A04||'
-    message_control_id = str(random.randint(0000000, 9999999)) + '||'
-    processing_id = 'D||'
-    version_id = '2.5||'
-    header_data = header + encoding + sending_app + sending_fac + receiving_app + receiving_fac + \
-    datetimestamp +  "||" + security + message_type + message_control_id + processing_id + version_id
+    header = 'MSH'
+    encoding = '^~|&'
+    sending_app = 'EPIC'
+    sending_fac = 'EPICADT'
+    receiving_app = 'SMS'
+    receiving_fac = 'SMSADT'
+    generate_sec = str(fake.last_name())
+    generate_first = str(random.choice(string.ascii_lowercase))
+    security = generate_sec + generate_first
+    datetimestamp = str(fake.past_datetime)
+    security = 'SDUDENHOFER'
+    message_type = 'ADT^A04'
+    message_control_id = str(random.randint(0000000, 9999999))
+    processing_id = 'D'
+    version_id = '2.5'
+    header_data = header + seperator + encoding + seperator + sending_app + seperator + sending_fac \
+        + seperator + receiving_app + seperator + receiving_fac + seperator +\
+    datetimestamp +  seperator + security + seperator + message_type + seperator + message_control_id +\
+        seperator + processing_id + seperator + version_id
     return header_data
 
 def event_type():
