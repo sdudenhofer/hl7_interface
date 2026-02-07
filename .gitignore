@@ -176,5 +176,5 @@ pyrightconfig.json
 # End of https://www.toptal.com/developers/gitignore/api/python
 
 # Skipping generated test data
-data/*.txt
+src/data/*.txt
 *env*
