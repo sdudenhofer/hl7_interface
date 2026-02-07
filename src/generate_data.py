@@ -83,20 +83,3 @@ def patient_ident(address):
 
 
 
-if __name__ == "__main__":
-    number = random.randint(1, 999)
-    output = open('data/hl7-testdata-' + str(number) + '.txt', 'w+')
-    count = 0
-    while count <= number:
-        add = generate_address()
-        header = hl7_header()
-        event = event_type()
-        patient = patient_ident(add)
-        output.write(header)
-        output.write("\n")
-        output.write(event)
-        output.write("\n")
-        output.write(patient)
-        output.write("\n\n")
-        count += 1
-
