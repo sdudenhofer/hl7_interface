@@ -32,3 +32,5 @@ async def generate_data():
 
 @app.get("/")
 async def home():
+    return 
+
