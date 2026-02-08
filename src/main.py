@@ -12,12 +12,13 @@ app.mount("/static", StaticFiles(directory="static"), name="static")
 
 templates = Jinja2Templates(directory="templates")
 
+
 @app.get("/generate_data")
 async def generate_data():
     number = random.randint(1, 999)
     count = 0
     while count <= number:
-        output = open('data/hl7-testdata-' + str(count) + '.txt', 'w+')
+        output = open("data/hl7-testdata-" + str(count) + ".txt", "w+")
         add = generate_address()
         header = hl7_header()
         event = event_type()
@@ -30,7 +31,7 @@ async def generate_data():
         output.write("\n\n")
         count += 1
 
+
 @app.get("/")
 async def home():
     return
-
