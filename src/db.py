@@ -4,7 +4,7 @@ from sqlmodel import create_engine
 from config import settings
 
 # set up nosql database if development and postgresql if prod
-if settings.ENV == 'development':
+if settings.ENV == "development":
     engine = create_engine(settings.DATABASE_URL, echo=settings.DEBUG)
     logger.add(
         sink="../logs/dblog_dev.log",
@@ -13,10 +13,10 @@ if settings.ENV == 'development':
     )
 
 
-if settings.ENV == 'production':
+if settings.ENV == "production":
     engine = create_engine(settings.DATABASE_URL, echo=settings.DEBUG)
     logger.add(
-        sink='../logs/dblog_prod.log',
+        sink="../logs/dblog_prod.log",
         level=settings.LOG_LEVEL,
-        format='{time} {level} {message}',
+        format="{time} {level} {message}",
     )
