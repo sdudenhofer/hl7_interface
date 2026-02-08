@@ -36,4 +36,5 @@ async def generate_data():
 async def interface():
     files = os.scandir(".data/")
     for file in files:
+        return
         
