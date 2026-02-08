@@ -1,5 +1,5 @@
 import random
-
+import os
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
@@ -8,7 +8,7 @@ from generate_data import event_type, generate_address, hl7_header, patient_iden
 
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="static"), name="static")
-
+db = duckdb.connect("database/hl7.duckdb")
 
 templates = Jinja2Templates(directory="templates")
 
@@ -32,6 +32,8 @@ async def generate_data():
         count += 1
 
 
-@app.get("/")
-async def home():
-    return
+@app.get("/interface")
+async def interface():
+    files = os.scandir(".data/")
+    for file in files:
+        
