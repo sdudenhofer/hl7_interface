@@ -1,7 +1,7 @@
-from sqlmodel import create_engine
-from config import settings
 from loguru import logger
+from sqlmodel import create_engine
 
+from config import settings
 
 # set up nosql database if development and postgresql if prod
 if settings.ENV == 'development':

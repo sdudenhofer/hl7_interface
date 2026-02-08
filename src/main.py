@@ -1,12 +1,10 @@
-from fastapi import FastAPI, Request
-import pandas as pd
 import random
-from fastapi.responses import HTMLResponse
+
+from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
-import os
 
-from generate_data import generate_address, hl7_header, event_type, patient_ident
+from generate_data import event_type, generate_address, hl7_header, patient_ident
 
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="static"), name="static")
@@ -34,5 +32,5 @@ async def generate_data():
 
 @app.get("/")
 async def home():
-    return 
+    return
 

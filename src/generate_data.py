@@ -1,7 +1,8 @@
-import random
 import datetime
-from faker import Faker
+import random
 import string
+
+from faker import Faker
 
 Faker.seed()
 fake = Faker()
@@ -33,9 +34,11 @@ def hl7_header():
     message_control_id = str(random.randint(0000000, 9999999))
     processing_id = 'D'
     version_id = '2.5'
-    header_data = header + seperator + encoding + seperator + sending_app + seperator + sending_fac \
+    header_data = header + seperator + encoding + seperator + sending_app + seperator + \
+        sending_fac \
         + seperator + receiving_app + seperator + receiving_fac + seperator +\
-    datetimestamp +  seperator + security + seperator + message_type + seperator + message_control_id +\
+    datetimestamp +  seperator + security + seperator + message_type + seperator + \
+        message_control_id +\
         seperator + processing_id + seperator + version_id
     return header_data
 
@@ -57,11 +60,13 @@ def patient_ident(address):
     patient_id_list = 'D 1||'
     alt_patient_id = str(random.randint(0, 999999999)) + "||"
     name = str(fake.name())
-    patient_name = name.split(' ')[1].strip(" ") + " " + name.split(' ')[0].strip(" ") + "^^^^||"
+    patient_name = name.split(' ')[1].strip(" ") + " " + name.split(' ')[0].strip(" ") \
+        + "^^^^||"
     new_pn = patient_name.replace(' ', '^')
     # patient_name = patient_name.join('^^^^||')
     maiden_name = str(fake.name_female())
-    mother_maiden = maiden_name.split(' ')[1].strip(" ") + " " + maiden_name.split(' ')[0].strip(" ") + "^^^^||"
+    mother_maiden = maiden_name.split(' ')[1].strip(" ") + " " + \
+        maiden_name.split(' ')[0].strip(" ") + "^^^^||"
     mother_maiden_name = mother_maiden.replace(' ', '^')
     dob = fake.date_of_birth(minimum_age=13, maximum_age=99).strftime('%Y%m%d') + "||"
     patient_sex = str(random.choice(sex)) + "||"
