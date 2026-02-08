@@ -34,7 +34,7 @@ def hl7_header():
     message_control_id = str(random.randint(0000000, 9999999))
     processing_id = 'D'
     version_id = '2.5'
-    header_data = header + seperator + encoding + seperator + sending_app + seperator + \
+    header_data = header + seperator + encoding + seperator + sending_app + seperator +\
         sending_fac \
         + seperator + receiving_app + seperator + receiving_fac + seperator +\
     datetimestamp +  seperator + security + seperator + message_type + seperator + \
@@ -79,7 +79,8 @@ def patient_ident(address):
     prim_lang = 'EN^^||'
     marital_status = 'M||'
     religion = 'NON||'
-    account_number = str(random.randint(1, 9999)) + "-" + str(random.randint(1, 9999)) + "||"
+    account_number = str(random.randint(1, 9999)) + "-" + str(random.randint(1, 9999))\
+          + "||"
     identification = set_id + patient_id + patient_id_list + alt_patient_id + \
     new_pn + mother_maiden_name + dob + patient_sex + alias + race + \
     patient_address + county_code + home_phone + bus_phone + prim_lang + \
