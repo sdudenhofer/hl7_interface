@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8857574||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||93923892||D 1||961586766||Gonzalez^Heather^^^^||Bryant^Charlene^^^^||19540907||F||||B||7085^Berg^Court^Apt.^750
+Willisbury^KS^798348007||+1-354-982-6965x6943||370.316.3515||EN^^||M||NON||2688-7325||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2383769||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||647825349||D 1||174102609||Esparza^Jeffery^^^^||Wilson^Robin^^^^||19470601||M||||B||211^Stephen^Trail
+Coxland^MO^722041825||428.828.5633x259||4613503624||EN^^||M||NON||7102-9401||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1645532||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||116910258||D 1||396582600||Carly^Mrs.^^^^||Perry^Cheryl^^^^||19960308||N||||B||38798^Cynthia^Course
+Moorechester^AK^225788141||3937678212||001-328-426-0825||EN^^||M||NON||2830-3377||
+

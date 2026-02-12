@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||413568||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||47733007||D 1||22136938||Day^Kimberly^^^^||Marshall^Kelly^^^^||19750619||F||||B||9425^Gene^Streets^Suite^464
+West^Emily^SC^193842450||4647065645||001-519-348-3883x412||EN^^||M||NON||2005-9573||
+

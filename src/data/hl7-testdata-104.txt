@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5627553||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||925399320||D 1||977835884||Black^Travis^^^^||Rice^Holly^^^^||19711222||N||||B||815^Joanna^Gateway^Suite^277
+New^Ralphland^MT^489338458||805.659.7362||001-576-605-8654x1135||EN^^||M||NON||4389-2358||
+

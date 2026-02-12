@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6292839||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||256946259||D 1||855850609||Graham^Michelle^^^^||Mclaughlin^Kristen^^^^||19620903||F||||B||656^Richard^Court^Apt.^503
+New^Michaelside^PW^118377796||(661)761-6088||432-808-7311x7595||EN^^||M||NON||3138-6617||
+

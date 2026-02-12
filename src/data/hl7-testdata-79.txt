@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1703243||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||318145767||D 1||659477008||Wade^Kimberly^^^^||Lawson^Beth^^^^||19680126||F||||B||1040^Michael^Station
+Port^Jesse^MD^391338582||906-343-2572||+1-425-789-1475||EN^^||M||NON||8387-5407||
+

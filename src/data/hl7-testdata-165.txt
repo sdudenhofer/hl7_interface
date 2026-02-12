@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5850647||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||732359024||D 1||454863086||Weber^Jennifer^^^^||Jackson^Jennifer^^^^||19790325||M||||B||757^Richardson^Harbors^Suite^418
+East^Donna^PA^189782031||(427)667-9377x4738||657-767-6074x901||EN^^||M||NON||432-5677||
+

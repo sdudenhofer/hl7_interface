@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||754109||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||602022072||D 1||959378972||Cooper^Michelle^^^^||Robertson^Susan^^^^||19890903||N||||B||396^Wright^Road
+West^Davidton^VI^120795753||001-810-581-1625x025||719.924.5728x62233||EN^^||M||NON||5517-5819||
+

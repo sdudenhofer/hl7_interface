@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5656545||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||267195422||D 1||114664360||Moore^Jordan^^^^||Garcia^Kimberly^^^^||19420601||M||||B||47649^Laura^Roads^Apt.^484
+Benjaminmouth^ND^991924527||911.806.1593||(436)309-8710||EN^^||M||NON||4047-8148||
+

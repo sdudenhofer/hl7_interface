@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2066294||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||34810826||D 1||190370209||Vaughn^Hannah^^^^||Luna^Julia^^^^||19401105||M||||B||03358^Obrien^Plain
+East^Angelicafort^AK^432565064||527.816.6775||833-959-6237x33079||EN^^||M||NON||7554-3221||
+

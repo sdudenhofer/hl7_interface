@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7006672||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||581074255||D 1||547099015||Weaver^Nathaniel^^^^||Gomez^Caitlin^^^^||19681225||M||||B||6921^Marcus^Island
+Frankhaven^CA^019746181||(940)747-3273x6707||001-895-904-2186||EN^^||M||NON||1124-4632||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1836961||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||500924561||D 1||495364198||Taylor^Kayla^^^^||Thompson^Victoria^^^^||19670113||F||||B||91028^Martin^Freeway^Apt.^057
+Thomasland^MH^835554070||716.937.6344||+1-217-320-4154x1946||EN^^||M||NON||6283-3327||
+

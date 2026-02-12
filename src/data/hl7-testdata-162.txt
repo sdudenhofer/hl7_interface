@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5183497||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||656788694||D 1||672916314||Lee^Kristopher^^^^||Armstrong^Ashley^^^^||19750627||M||||B||994^Andrea^Spur
+Lindahaven^NV^866695022||351-321-0583x177||7069369995||EN^^||M||NON||5392-5828||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||46789||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||890528516||D 1||165041133||Bowman^Jeffrey^^^^||Wright^Rebecca^^^^||20050422||M||||B||9434^Marc^Squares
+East^Austinshire^NH^018953878||+1-569-997-2193x2334||682.901.4695x0495||EN^^||M||NON||9757-2459||
+

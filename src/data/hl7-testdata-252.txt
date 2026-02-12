@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9183681||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||896688081||D 1||399949520||Simpson^Jeffrey^^^^||Barrett^Krista^^^^||19910423||F||||B||47529^Kirk^Wall
+Reginaldstad^GU^865359666||+1-713-794-7057x8742||907.429.1140||EN^^||M||NON||1803-1947||
+

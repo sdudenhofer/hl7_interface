@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1338793||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||878005000||D 1||306171867||Hammond^Robert^^^^||Banks^Kimberly^^^^||20000621||F||||B||0336^Jason^Stravenue^Suite^524
+South^Diana^ME^615492014||(846)557-9795x50962||9438020691||EN^^||M||NON||9660-6663||
+

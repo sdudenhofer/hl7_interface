@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7326514||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||366528984||D 1||683903668||Jimenez^Mark^^^^||Mitchell^Brooke^^^^||19430706||F||||B||762^Deborah^Trafficway^Suite^004
+Port^Gary^ME^354912678||875.552.3611||371-216-3319x60590||EN^^||M||NON||3969-1231||
+

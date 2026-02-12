@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3205621||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||212620836||D 1||272931319||Cowan^Frank^^^^||Gentry^Susan^^^^||19361021||N||||B||764^Jessica^Ville^Apt.^664
+Dawnport^MH^479608392||297.890.5195x029||444.563.9795||EN^^||M||NON||8681-2013||
+

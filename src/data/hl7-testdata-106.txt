@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||617414||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||158064932||D 1||538189353||Lara^Victoria^^^^||Cooper^Chelsea^^^^||19530326||F||||B||7724^Brittany^Manors^Apt.^825
+Lake^Annton^VI^997135574||524.986.4734x65420||001-779-481-0671||EN^^||M||NON||1134-7325||
+

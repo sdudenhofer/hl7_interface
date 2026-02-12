@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||150538||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||777688831||D 1||502192749||Estes^James^^^^||James^Crystal^^^^||19560125||F||||B||374^Anthony^Prairie^Suite^077
+Port^Colleen^RI^765253415||(417)360-8348||830.565.0049||EN^^||M||NON||3950-5049||
+

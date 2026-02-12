@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8487060||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||875658369||D 1||971619761||Bush^Benjamin^^^^||Cook^Katherine^^^^||19521119||N||||B||16099^Amanda^Ferry^Apt.^232
+Michaelside^ME^256023332||(948)680-2662x025||001-840-940-5555x6172||EN^^||M||NON||1926-6833||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1595624||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||123632701||D 1||516784375||Ortiz^Jason^^^^||Miles^Cindy^^^^||19930323||M||||B||8177^Lambert^Circle
+Troyburgh^MA^861691862||451-444-6416x248||+1-896-972-3263||EN^^||M||NON||5095-7823||
+

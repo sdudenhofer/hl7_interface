@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1153294||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||699342022||D 1||58458310||Nelson^Kevin^^^^||Bates^Monica^^^^||19950511||F||||B||3595^Cannon^Burg
+Port^Connieshire^DE^441353718||+1-660-238-4632x23468||001-913-210-0581x71041||EN^^||M||NON||6899-1377||
+

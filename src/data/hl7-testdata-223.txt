@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||578033||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||928945909||D 1||79541510||Harris^Deanna^^^^||Marshall^Lisa^^^^||19330929||F||||B||0716^Joshua^Ford
+Mahoneyport^OK^424147552||431.303.4113||+1-627-658-8760x38124||EN^^||M||NON||9454-4941||
+

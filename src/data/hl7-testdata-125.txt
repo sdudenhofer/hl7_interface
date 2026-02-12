@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8891182||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||45768558||D 1||537545794||Hanna^Kim^^^^||Sandra^Mrs.^^^^||19951209||M||||B||9144^Obrien^Forges
+South^Zoemouth^NM^743965852||(872)528-1963x7870||(426)223-6143||EN^^||M||NON||8864-7846||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6682197||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||24831004||D 1||475407202||Aguilar^Kathleen^^^^||Anderson^Samantha^^^^||20070704||N||||B||8731^Tina^Field^Apt.^733
+Wongstad^UT^758052648||(671)833-1979||953.685.6298||EN^^||M||NON||588-6691||
+

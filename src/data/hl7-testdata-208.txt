@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7831068||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||235432713||D 1||760081051||Fitzpatrick^Stacy^^^^||Simmons^Heather^^^^||19920224||F||||B||2553^Madison^Streets
+Lake^Cindy^PA^989116191||543-753-5871||666.701.2368||EN^^||M||NON||3191-7311||
+

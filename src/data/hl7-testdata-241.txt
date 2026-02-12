@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1348957||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||638823153||D 1||925110749||Rodriguez^Jacob^^^^||Stewart^Ashley^^^^||19630609||N||||B||34508^Leah^Canyon^Apt.^368
+Alistad^KS^058329147||001-786-351-6513x588||(450)948-8461x699||EN^^||M||NON||8158-9605||
+

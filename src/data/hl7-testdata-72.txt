@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8874655||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||364708072||D 1||315946945||Patrick^Jonathan^^^^||Torres^Jessica^^^^||19420914||F||||B||7810^Tyler^Trail^Suite^302
+West^Rachelborough^NE^577608985||228-597-5229||717-540-3609x07715||EN^^||M||NON||9833-2016||
+

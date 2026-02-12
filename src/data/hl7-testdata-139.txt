@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2632589||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||391669223||D 1||438580072||Gonzalez^Steve^^^^||Hogan^Sabrina^^^^||19670804||M||||B||21654^Donna^View^Suite^442
+Harmonville^IL^949982622||+1-525-280-7851x4306||4806128938||EN^^||M||NON||8248-2957||
+

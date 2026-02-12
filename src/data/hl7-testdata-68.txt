@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7650225||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||357971043||D 1||153708741||Sanders^Phillip^^^^||Wolf^Raven^^^^||19561109||F||||B||50850^Melissa^Vista
+New^Brettmouth^NE^929674543||(706)535-9274||232.468.6685||EN^^||M||NON||4642-1029||
+

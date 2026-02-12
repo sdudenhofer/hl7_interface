@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||522346||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||799079475||D 1||194244417||Love^Colleen^^^^||Craig^Joy^^^^||19950920||M||||B||40314^Beverly^Forges^Apt.^793
+Michaelport^GA^113371632||304-612-6668x6873||(655)560-9570x231||EN^^||M||NON||7217-966||
+

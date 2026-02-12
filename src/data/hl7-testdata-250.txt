@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8848989||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||575796681||D 1||472979246||Castillo^John^^^^||Robertson^Shelly^^^^||19790313||N||||B||629^Russell^Pike^Suite^783
+West^Lucas^WA^641495775||001-426-667-8179x9633||245.667.2637||EN^^||M||NON||679-8437||
+

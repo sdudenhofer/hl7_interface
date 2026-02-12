@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||562643||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||730150257||D 1||678720305||Conrad^Daniel^^^^||Bowen^Jacqueline^^^^||20110327||N||||B||4564^Friedman^Throughway
+Port^Pennystad^ME^800354373||+1-587-867-5174x8235||857.299.2346x499||EN^^||M||NON||2420-658||
+

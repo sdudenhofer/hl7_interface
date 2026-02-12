@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7836614||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||321961707||D 1||606848848||Burns^Brian^^^^||Farmer^Jamie^^^^||19440710||M||||B||97952^Miller^Squares
+Lake^Terriview^ID^154812779||587.293.8374x41635||322-944-8474x34739||EN^^||M||NON||3417-6047||
+

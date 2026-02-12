@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4549356||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||710815942||D 1||149904250||Chapman^Justin^^^^||Dyer^Diana^^^^||19270408||N||||B||73005^Edward^Plains
+East^John^AZ^355407355||(456)297-4249x5148||001-305-763-0354x556||EN^^||M||NON||3962-8268||
+

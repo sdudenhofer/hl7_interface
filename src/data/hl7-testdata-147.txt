@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3953749||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||548915628||D 1||559524971||Tucker^Mary^^^^||Holden^Sabrina^^^^||19381228||M||||B||8618^Brian^Rue^Suite^757
+New^Saraland^UT^550983959||482-737-1671||(602)810-9811||EN^^||M||NON||8211-4484||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9299123||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||703335982||D 1||815683705||Mcdowell^Mark^^^^||Shelia^Dr.^^^^||19391128||M||||B||832^Schwartz^Island^Apt.^932
+North^Andrew^FL^898866381||842-407-7988x32488||628-890-9811||EN^^||M||NON||3564-826||
+

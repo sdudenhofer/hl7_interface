@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6699554||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||54026019||D 1||165212459||Parker^Janet^^^^||Martinez^Julia^^^^||19780425||F||||B||5665^Robin^Lake
+Welchville^NJ^596383557||(580)291-9531x7575||001-832-706-1546x9138||EN^^||M||NON||2145-8177||
+

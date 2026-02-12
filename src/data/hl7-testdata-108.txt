@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7769637||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||460815588||D 1||232538543||Lopez^Nicole^^^^||Leonard^Ashley^^^^||19920406||M||||B||14923^Nicholas^Points
+North^Andreport^MH^813476015||985.391.9677||321-556-4799x215||EN^^||M||NON||132-656||
+

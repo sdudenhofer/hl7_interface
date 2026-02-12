@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4732259||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||796188265||D 1||952389334||Bailey^Michelle^^^^||Clark^Erin^^^^||19630217||N||||B||041^Aguilar^Oval^Suite^821
+North^Rodneymouth^HI^898047186||(284)510-3948x58437||001-274-320-3590x920||EN^^||M||NON||9222-6014||
+

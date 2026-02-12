@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2879794||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||431892608||D 1||74085342||Murphy^Patrick^^^^||Miller^Jennifer^^^^||19830106||N||||B||1429^Williams^Harbors^Suite^857
+Port^Stacymouth^IL^240174548||244.626.7020x096||317.504.1910x79156||EN^^||M||NON||1016-4451||
+

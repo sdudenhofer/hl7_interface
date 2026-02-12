@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3812416||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||96640371||D 1||891766648||Silva^Joshua^^^^||Hall^Joy^^^^||19741230||M||||B||50741^Marisa^Ramp
+Port^Michellefurt^OR^733086961||445-712-7727||964-289-7177||EN^^||M||NON||7258-9206||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6099446||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||457774694||D 1||27307128||Haas^Laura^^^^||Stone^Mary^^^^||19910120||M||||B||96287^Lydia^Estates^Apt.^209
+Cathyport^CA^670359869||708-412-3866||001-573-257-7355||EN^^||M||NON||390-53||
+

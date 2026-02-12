@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9166720||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||591446496||D 1||370869995||White^Mary^^^^||Gomez^Madison^^^^||19330720||F||||B||5892^Deborah^Shore^Apt.^122
+Port^Johnfurt^VA^993207752||001-860-511-2681x98804||590.404.1005x170||EN^^||M||NON||1778-8465||
+

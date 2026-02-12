@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1481358||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||929079795||D 1||823548943||Murphy^Emily^^^^||Nguyen^Susan^^^^||20100803||N||||B||86613^Ayala^Ports^Suite^211
+Anthonyburgh^SD^556187778||+1-907-502-8122x7384||969.944.8041||EN^^||M||NON||3425-9413||
+

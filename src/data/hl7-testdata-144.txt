@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1907285||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||868860754||D 1||390467956||Gonzalez^Christina^^^^||Knight^Rebecca^^^^||19650123||M||||B||7183^Camacho^Vista^Suite^370
+New^Nicholaston^HI^470785832||001-251-201-8153x55215||(390)757-3309x24410||EN^^||M||NON||4996-3788||
+

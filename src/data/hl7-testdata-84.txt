@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9553405||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||364697944||D 1||475244437||Hays^Lauren^^^^||Lawrence^Sherry^^^^||19370322||M||||B||306^Michael^Ramp^Suite^970
+Calhounland^NV^969813230||001-905-537-1635||001-332-305-8540x117||EN^^||M||NON||159-506||
+

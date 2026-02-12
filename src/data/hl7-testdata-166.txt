@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3025463||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||708356136||D 1||667950768||Collins^Natalie^^^^||Willis^Linda^^^^||19670602||M||||B||15838^Stephanie^Underpass^Suite^192
+Freemanshire^SD^079605455||898-779-9851x9915||001-696-998-1121x4414||EN^^||M||NON||2697-3771||
+

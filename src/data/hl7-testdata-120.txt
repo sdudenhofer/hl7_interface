@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4846411||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||348312791||D 1||12357773||Evans^Alan^^^^||Williams^Nicole^^^^||19680808||N||||B||57784^Cory^Vista
+North^Michelleton^SC^926732483||+1-257-930-9245x64033||+1-232-797-1075x712||EN^^||M||NON||151-6423||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2687874||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||641691663||D 1||769101292||Hansen^Jessica^^^^||Bauer^Lisa^^^^||19291130||F||||B||45124^Lisa^Stravenue
+Jacksonburgh^MS^690612084||460.888.6992||705.414.3289x008||EN^^||M||NON||8880-356||
+

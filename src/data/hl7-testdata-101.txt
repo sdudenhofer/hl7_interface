@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8807143||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||718454780||D 1||259775977||Thompson^Connor^^^^||Michelle^Ms.^^^^||19860123||F||||B||082^Deleon^Hollow^Suite^722
+Lake^Frances^MI^224639595||609.751.9238x9112||+1-412-871-2640||EN^^||M||NON||8864-4993||
+
