@@ -1,11 +1,14 @@
 import random
 
+
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
-
+import pathlib
+import os
+import pandas as pd
 from generate_data import event_type, generate_address, hl7_header, patient_ident
-
+import json
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
@@ -30,8 +33,15 @@ async def generate_data():
         output.write(patient)
         output.write("\n\n")
         count += 1
+    return "files Generated"
 
 
-@app.get("/")
-async def home():
-    return
+@app.get("/interface")
+async def interface():
+    directory = pathlib.Path("./data")
+    for item in directory.iterdir():
+        data = pd.read_csv(item, sep='|', header=None, engine="python")
+        df = pd.DataFrame(data)
+        json_data = df.to_json()
+        return json_data
+    # return os.listdir()
