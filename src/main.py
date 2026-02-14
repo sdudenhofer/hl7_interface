@@ -9,12 +9,14 @@ import os
 import pandas as pd
 from generate_data import event_type, generate_address, hl7_header, patient_ident
 import json
+import duckdb as db
+
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 
 templates = Jinja2Templates(directory="templates")
-
+database = db.connect("database/patient_data.duckdb")
 
 @app.get("/generate_data")
 async def generate_data():
@@ -42,6 +44,4 @@ async def interface():
     for item in directory.iterdir():
         data = pd.read_csv(item, sep='|', header=None, engine="python")
         df = pd.DataFrame(data)
-        json_data = df.to_json()
-        return json_data
-    # return os.listdir()
+        
