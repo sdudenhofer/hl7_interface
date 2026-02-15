@@ -43,4 +43,4 @@ async def interface():
     for item in directory.iterdir():
         data = pd.read_csv(item, sep='|', header=None, engine="python")
         df = pd.DataFrame(data)
-        
+        return df
