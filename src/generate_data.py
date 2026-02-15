@@ -148,8 +148,18 @@ def patient_ident(address):
     return identification
 
 def patient_visit():
+    sep = "||"
     set_id = random.randint(1, 9999)
     patient_class = random.random('O', 'I')
     room_no = random.randint(100, 999)
     patient_location = f"{room_no}~"
-    
+    visit = (
+        set_id +
+        sep +
+        patient_class +
+        sep +
+        room_no +
+        sep +
+        patient_location
+    )
+    return visit
