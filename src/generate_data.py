@@ -39,7 +39,7 @@ def hl7_header():
     generate_sec = str(fake.last_name())
     generate_first = str(random.choice(string.ascii_lowercase))
     security = generate_sec + generate_first
-    datetimestamp = str(fake.past_datetime)
+    datetimestamp = datetime.datetime.now().strftime("%Y%m%d%H%M%S")
     security = "SDUDENHOFER"
     message_type = random.random(ADT_Type)
     message_control_id = str(random.randint(0000000, 9999999))
