@@ -1,7 +1,7 @@
 import random
 
 
-from fastapi import FastAPI
+from fastapi import FastAPI, BackgroundTasks
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 import pathlib
@@ -9,14 +9,13 @@ import os
 import pandas as pd
 from generate_data import event_type, generate_address, hl7_header, patient_ident
 import json
-import duckdb as db
+from loguru import logger
 
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 
 templates = Jinja2Templates(directory="templates")
-database = db.connect("database/patient_data.duckdb")
 
 @app.get("/generate_data")
 async def generate_data():

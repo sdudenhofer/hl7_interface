@@ -1,6 +1,7 @@
 import datetime
 import random
 import string
+from string import templatelib
 
 from faker import Faker
 
@@ -18,6 +19,14 @@ def generate_address() -> str:
     address = add1.replace(",", "")
     return address
 
+ADT_Type = [
+    'ADT^A01',
+    'ADT^A02',
+    'ADT^A03',
+    'ADT^A04',
+    'ADT^A05',
+    'ADT^A08',
+]
 
 def hl7_header():
     datetimestamp = datetime.datetime.now().strftime("%Y%m%d%H%M%S")
@@ -32,7 +41,7 @@ def hl7_header():
     security = generate_sec + generate_first
     datetimestamp = str(fake.past_datetime)
     security = "SDUDENHOFER"
-    message_type = "ADT^A04"
+    message_type = random.random(ADT_Type)
     message_control_id = str(random.randint(0000000, 9999999))
     processing_id = "D"
     version_id = "2.5"
@@ -137,3 +146,10 @@ def patient_ident(address):
         + account_number
     )
     return identification
+
+def patient_visit():
+    set_id = random.randint(1, 9999)
+    patient_class = random.random('O', 'I')
+    room_no = random.randint(100, 999)
+    patient_location = f"{room_no}~"
+    
