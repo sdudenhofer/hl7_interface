@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9507446||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||218736804||D 1||290365635||Reyes^Pamela^^^^||Hernandez^Wendy^^^^||19951206||F||||B||704^Vasquez^Points
+Jeffreyview^FM^355847062||+1-821-494-1279x286||+1-673-478-9958||EN^^||M||NON||5809-5382||
+

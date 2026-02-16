@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2858930||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||930228380||D 1||86609908||Fuller^Amy^^^^||Salazar^Pamela^^^^||20060904||N||||B||PSC^0453^Box^3487
+APO^AE^436236934||+1-245-691-4814x77147||+1-627-886-9094||EN^^||M||NON||8661-5115||
+

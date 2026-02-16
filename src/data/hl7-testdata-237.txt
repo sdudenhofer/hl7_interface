@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9672550||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||517638680||D 1||586376728||Martinez^Matthew^^^^||Porter^Christina^^^^||19280415||N||||B||779^West^Springs^Suite^251
+Potterview^AR^587811280||664.813.0520||685.748.5063||EN^^||M||NON||6564-6441||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2914366||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||125775492||D 1||83069500||Johnston^Samantha^^^^||Griffin^Martha^^^^||19330720||N||||B||10385^Sandra^Branch
+West^Crystalmouth^AR^990289030||001-899-505-1593x75499||+1-230-501-8891x898||EN^^||M||NON||7787-5613||
+

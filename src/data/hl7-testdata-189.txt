@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4031032||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||417625852||D 1||248263399||Castro^Melissa^^^^||Miller^Kayla^^^^||19511118||N||||B||67422^Richmond^Throughway^Suite^971
+Mooreville^KY^665146454||+1-764-361-1547x618||293.919.6599x146||EN^^||M||NON||3966-8712||
+

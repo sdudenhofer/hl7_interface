@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9372420||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||581841430||D 1||988724752||Thomas^Jacqueline^^^^||Yang^Kayla^^^^||20120702||F||||B||387^David^Throughway
+Port^Kellyside^PA^783071651||429.302.2174||+1-841-574-1449x0785||EN^^||M||NON||7961-2237||
+

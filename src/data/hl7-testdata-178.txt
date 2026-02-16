@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3130696||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||717690007||D 1||691261729||Yang^Richard^^^^||Castillo^Jessica^^^^||19961107||N||||B||8641^Leon^Tunnel
+Lake^Jamesmouth^VT^201751171||3896878195||266.633.8458x68770||EN^^||M||NON||8826-4255||
+

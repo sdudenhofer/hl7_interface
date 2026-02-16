@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8144484||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||467106490||D 1||66157776||Jonathan^Mr.^^^^||Williams^Julie^^^^||19391002||F||||B||885^Miller^Fort^Suite^101
+Andersonton^NE^587716290||001-296-711-6789x603||001-929-744-8331x2678||EN^^||M||NON||6843-5413||
+

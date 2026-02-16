@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||756848||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||647322370||D 1||8628152||Jenkins^Sarah^^^^||Shannon^Mrs.^^^^||19441106||M||||B||6720^Dixon^Village
+Alexanderside^FL^981758260||+1-738-564-9516x64967||001-667-996-8673x46026||EN^^||M||NON||6289-4638||
+

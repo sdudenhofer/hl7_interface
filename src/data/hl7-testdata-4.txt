@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9570523||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||64227866||D 1||295671306||Oconnell^Sarah^^^^||Johnson^Janice^^^^||19620512||M||||B||702^Rivera^Track
+East^Justin^WV^355836392||322-742-5100x81528||306.509.4389x62470||EN^^||M||NON||4289-2601||
+

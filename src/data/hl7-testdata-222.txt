@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||334521||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||50566521||D 1||499808355||Johnson^Anna^^^^||Burns^Amy^^^^||19730831||N||||B||4517^Norton^Extensions^Apt.^264
+Lake^Stacey^AK^135876902||501-617-6691x088||572-788-7978x00227||EN^^||M||NON||8579-1284||
+

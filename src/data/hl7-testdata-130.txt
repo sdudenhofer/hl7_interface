@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2001624||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||39085413||D 1||499701295||Lopez^Jose^^^^||Nash^Priscilla^^^^||19481118||M||||B||73106^Dominic^Rapids^Apt.^456
+North^Loriburgh^TX^868356463||207-691-2470x3533||+1-920-770-8574||EN^^||M||NON||7384-220||
+

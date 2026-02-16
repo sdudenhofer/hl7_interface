@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4941923||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||712035047||D 1||630139546||Andrews^Tracy^^^^||Pena^Tamara^^^^||19280526||M||||B||79197^Lindsey^Forges
+New^Rogermouth^MT^840169279||+1-981-865-7601x9711||811-475-5652x72466||EN^^||M||NON||3322-3107||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6723305||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||576587756||D 1||740590080||Wood^Miguel^^^^||Weber^Diane^^^^||20080604||M||||B||4994^Romero^Neck^Suite^621
+North^Saratown^DE^940389690||773-374-8186x813||4925953533||EN^^||M||NON||4161-4175||
+

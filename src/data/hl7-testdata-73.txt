@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2356074||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||361880490||D 1||548622505||Ramirez^Laura^^^^||Miller^Miranda^^^^||19290701||F||||B||0987^Kennedy^Summit
+Marshmouth^MT^620806418||001-208-747-6994x1686||001-912-798-1541x5826||EN^^||M||NON||7862-5453||
+

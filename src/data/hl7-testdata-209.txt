@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4065187||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||579743238||D 1||201944646||Nelson^Kenneth^^^^||Miles^Teresa^^^^||19790920||M||||B||972^Mendoza^Skyway
+West^Roger^OR^079234975||(753)936-4948||573.439.1653||EN^^||M||NON||3750-1638||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3617911||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||144532298||D 1||796245616||Thompson^Corey^^^^||Carroll^Kimberly^^^^||20110719||F||||B||695^Jennifer^Squares
+South^Gabrielle^DC^745231201||+1-304-362-5062x99747||722-654-5475x4814||EN^^||M||NON||5082-6665||
+

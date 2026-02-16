@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2560820||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||474844782||D 1||648192327||Johnson^Nicholas^^^^||Woods^Nicole^^^^||19460325||F||||B||024^Aguirre^Isle^Apt.^862
+Katherineton^DE^071136582||001-699-248-6314x4591||944.267.6318||EN^^||M||NON||6616-1971||
+

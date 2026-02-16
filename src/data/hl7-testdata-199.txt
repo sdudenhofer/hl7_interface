@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||150365||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||114713394||D 1||483352057||Wright^Jody^^^^||Jackson^Joanne^^^^||19760311||M||||B||858^Ramos^River
+North^Rachelland^NM^223661988||(452)936-7932x890||001-773-738-9514||EN^^||M||NON||1049-364||
+

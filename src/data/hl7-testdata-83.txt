@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2772810||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||523014575||D 1||12556669||Orr^Joseph^^^^||Martin^Lisa^^^^||19450505||M||||B||75536^Shelby^Spur^Suite^121
+New^Virginia^VA^456835535||(891)716-6497||932-335-4867||EN^^||M||NON||6949-6799||
+

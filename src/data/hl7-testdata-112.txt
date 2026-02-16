@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4669184||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||550982737||D 1||368586533||Randall^Samantha^^^^||Forbes^Lori^^^^||19950823||N||||B||6919^Fletcher^Isle
+Martintown^PA^703046858||458-246-7522x859||6545747154||EN^^||M||NON||9587-4171||
+

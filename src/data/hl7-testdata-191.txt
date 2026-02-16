@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7286132||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||337448456||D 1||438432772||Keith^Garrett^^^^||Martinez^Sherri^^^^||19660515||F||||B||3849^David^Motorway
+New^David^CT^571614218||953.741.4277x5684||7704586814||EN^^||M||NON||527-8823||
+

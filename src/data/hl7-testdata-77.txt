@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1950957||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||316094440||D 1||461478170||Bowers^Richard^^^^||Reyes^Taylor^^^^||20020521||M||||B||580^Bell^Ports^Apt.^816
+Adamsshire^VT^436685365||001-899-977-6181||001-281-963-9273x863||EN^^||M||NON||9052-8041||
+

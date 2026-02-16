@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||9658650||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||148214678||D 1||337160225||Ward^James^^^^||Laura^Dr.^^^^||19960924||F||||B||210^Ryan^Prairie
+Mcgeeside^FM^292798454||584.391.1147x8436||+1-851-569-7848x1568||EN^^||M||NON||9720-4340||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6354487||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||963426534||D 1||830599198||Joyce^Tonya^^^^||Robertson^Kristi^^^^||20010525||F||||B||92895^Jeremy^Mountains^Suite^445
+Melanieshire^GU^238866792||718.279.3740||296.709.9097||EN^^||M||NON||7819-2139||
+

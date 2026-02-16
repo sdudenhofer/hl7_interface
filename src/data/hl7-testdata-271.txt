@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5552565||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||382823744||D 1||374388612||Gutierrez^Kimberly^^^^||Fuller^Rebecca^^^^||19400619||F||||B||701^Brooks^Villages^Apt.^655
+Port^Joseph^VA^097554442||5313087787||001-280-461-4215x325||EN^^||M||NON||8340-5063||
+

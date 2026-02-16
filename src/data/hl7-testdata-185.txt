@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2276105||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||586050003||D 1||411489386||Amanda^Mrs.^^^^||Webster^Regina^^^^||19970107||F||||B||4644^Jennifer^Squares
+Andersonstad^ID^584686940||481.491.9537x632||(539)924-7172x25680||EN^^||M||NON||3883-4122||
+

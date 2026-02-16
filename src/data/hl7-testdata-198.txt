@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3167958||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||86173138||D 1||325787820||Patterson^Stephanie^^^^||Johnson^Patricia^^^^||19430211||N||||B||48910^Ryan^Pike
+Banksmouth^DC^085826008||492-625-3678x990||+1-610-827-3808x2735||EN^^||M||NON||7908-912||
+

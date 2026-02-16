@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||794579||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||83216471||D 1||811614009||Smith^Tammy^^^^||King^Danielle^^^^||19530430||F||||B||3548^Kimberly^Corner^Suite^901
+Lake^Susanland^CO^863726735||+1-407-451-5099||797-510-8848x53543||EN^^||M||NON||3407-3801||
+

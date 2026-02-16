@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3691939||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||868137565||D 1||687443311||Osborne^Beth^^^^||Martin^Brandy^^^^||19850730||N||||B||819^Williams^Summit^Suite^610
+North^Traceyton^MD^877104471||5264396229||210-241-7365||EN^^||M||NON||1364-2656||
+

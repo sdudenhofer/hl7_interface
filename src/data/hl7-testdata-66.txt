@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4954325||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||593005797||D 1||256026161||Stevens^Robert^^^^||Johnson^Jennifer^^^^||19841227||F||||B||09570^White^Terrace^Suite^927
+New^Heather^TX^620658573||672.599.8388x65218||(200)445-8773||EN^^||M||NON||2446-7913||
+

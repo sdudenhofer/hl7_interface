@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6657689||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||266945522||D 1||235318275||Horton^David^^^^||Walsh^Kathy^^^^||19871128||N||||B||7992^Yolanda^Lights
+Lake^Maryhaven^NM^955195575||001-587-330-2604x08665||3704096022||EN^^||M||NON||2351-1803||
+

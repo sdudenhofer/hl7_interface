@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5125542||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||343289428||D 1||161135962||Wells^Brian^^^^||Fisher^Tina^^^^||19900204||M||||B||3412^Andrea^Overpass
+East^Nicholasburgh^WV^682218363||+1-514-806-5351x89304||001-605-219-0249x420||EN^^||M||NON||9084-7807||
+

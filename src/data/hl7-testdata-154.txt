@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2223463||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||501572247||D 1||619222552||Austin^Nicole^^^^||Christian^Brenda^^^^||19720801||F||||B||80543^Sandra^Creek^Apt.^519
+Port^Barbara^OH^070958558||209.319.8669||(823)449-2909x15466||EN^^||M||NON||4341-8979||
+

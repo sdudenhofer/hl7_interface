@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4471703||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||318643300||D 1||795567230||Velasquez^Rebekah^^^^||Matthews^Abigail^^^^||19960608||F||||B||2656^Martin^Pass^Suite^317
+Trevinotown^SD^512969225||4267308996||+1-426-272-3460x790||EN^^||M||NON||8536-3976||
+

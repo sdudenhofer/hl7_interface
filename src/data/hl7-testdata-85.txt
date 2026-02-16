@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5194500||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||465159077||D 1||822388073||Cohen^Emily^^^^||Mooney^Rachel^^^^||19471207||M||||B||34014^Paula^Summit
+Hinesburgh^RI^334426896||216-592-6749x3325||(280)277-3975x5135||EN^^||M||NON||967-5293||
+

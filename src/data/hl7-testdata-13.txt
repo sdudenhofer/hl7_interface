@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8076262||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||699366867||D 1||443752582||Marsh^Anna^^^^||Long^Brittany^^^^||19470601||F||||B||07385^Walker^Mission
+East^Kristen^NV^186092601||001-525-667-2828x831||425-208-4401x66643||EN^^||M||NON||2459-4522||
+

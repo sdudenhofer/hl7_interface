@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5730275||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||673371477||D 1||315973520||Gray^Cory^^^^||Bowman^Alexis^^^^||19850913||M||||B||USNS^Warner
+FPO^AP^213637147||001-745-945-5748x37734||(226)892-8112||EN^^||M||NON||2686-531||
+

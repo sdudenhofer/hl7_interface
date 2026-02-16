@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3332389||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||411957133||D 1||962744843||Bowman^Emily^^^^||Anderson^Patricia^^^^||19850624||N||||B||070^Brent^Ferry
+Kristaland^RI^463752801||5882092239||(712)495-0582x53261||EN^^||M||NON||7799-8301||
+

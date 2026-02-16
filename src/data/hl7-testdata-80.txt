@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8004279||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||390061421||D 1||487611653||Huang^Dean^^^^||Morris^Rachael^^^^||19730211||M||||B||732^Horne^Flats
+Mejiabury^KS^359972969||5065391858||(478)416-6114||EN^^||M||NON||7674-3401||
+

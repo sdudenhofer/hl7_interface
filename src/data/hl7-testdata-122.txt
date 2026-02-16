@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4452456||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||789669287||D 1||95000783||Garcia^Patricia^^^^||Barnes^Jessica^^^^||19770528||M||||B||75497^Davis^Manors^Suite^759
+Lake^Jennifer^FL^992288148||+1-584-227-9169x45338||9798668289||EN^^||M||NON||2506-857||
+

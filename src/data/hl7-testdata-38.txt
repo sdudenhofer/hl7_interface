@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4872478||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||27179704||D 1||922675719||Chapman^Kimberly^^^^||Crawford^Kimberly^^^^||19600208||F||||B||29853^Peter^Divide^Suite^871
+Yvonneview^OH^339086240||(962)319-6939x6984||001-335-273-4723x952||EN^^||M||NON||3258-8426||
+

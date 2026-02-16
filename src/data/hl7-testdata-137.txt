@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5867529||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||325422747||D 1||358768010||Smith^Danny^^^^||Garcia^Linda^^^^||19400318||F||||B||353^Andrews^Road^Suite^283
+Jacquelineton^SC^172872359||576.222.2935||435.752.1155x3026||EN^^||M||NON||2132-2998||
+

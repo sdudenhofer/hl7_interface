@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||7668970||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||478816962||D 1||364393293||Oliver^Gary^^^^||Barnett^Kristie^^^^||19321029||F||||B||426^Hickman^Union
+New^Pennyberg^WY^242631202||(907)388-4705||+1-558-674-7617x46269||EN^^||M||NON||2751-9404||
+

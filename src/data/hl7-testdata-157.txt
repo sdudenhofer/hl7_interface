@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3499218||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||714567380||D 1||839848080||Warren^Felicia^^^^||Kelley^Angela^^^^||19600715||N||||B||947^Schmitt^Street^Suite^449
+Lake^Ricky^MA^531697515||469.231.6571||001-277-256-4954x1650||EN^^||M||NON||7401-1984||
+

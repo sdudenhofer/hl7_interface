@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5185834||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||162285301||D 1||780103719||Hunt^Daniel^^^^||Carr^Kelly^^^^||19530816||N||||B||762^Bates^Highway^Suite^075
+New^Jessebury^NY^654667357||(513)231-0694x262||+1-622-382-4965x8177||EN^^||M||NON||441-1176||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4830146||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||211114159||D 1||290751865||Pena^Richard^^^^||Johnson^Jennifer^^^^||19390603||N||||B||90435^Key^Stravenue^Suite^451
+Port^Cindyton^IN^754383147||+1-836-880-0192x27864||9987961781||EN^^||M||NON||9442-3785||
+

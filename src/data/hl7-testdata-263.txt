@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||443989||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||105017280||D 1||359368660||Campos^Michael^^^^||Garza^Megan^^^^||19330827||F||||B||846^Tyler^Pines^Suite^284
+West^Oliviabury^ND^551854457||6276801442||899-774-7931x94748||EN^^||M||NON||389-7999||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3487839||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||551232019||D 1||540996210||Hale^Jesus^^^^||Watson^Stephanie^^^^||20070920||F||||B||905^Moran^Knoll^Suite^480
+Kristyfort^DC^765982065||001-479-407-8169x85746||527.740.4499||EN^^||M||NON||3871-6405||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2300693||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||653311558||D 1||552453760||Miller^Traci^^^^||Humphrey^Leslie^^^^||19490622||F||||B||5656^Galloway^Street^Apt.^846
+West^Joseph^HI^445271443||9973443290||(418)596-6835x1235||EN^^||M||NON||8514-8982||
+

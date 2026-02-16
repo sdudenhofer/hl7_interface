@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||2669379||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||935998446||D 1||49690764||Jones^Alexander^^^^||Mann^Melissa^^^^||19431117||M||||B||478^Ho^Run^Suite^595
+New^Kristine^TN^724323057||283.384.5064x200||(599)257-5198x7752||EN^^||M||NON||4950-254||
+

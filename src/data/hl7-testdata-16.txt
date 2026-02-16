@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8492998||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||843147173||D 1||502864820||Hayes^Danny^^^^||Anderson^Rachel^^^^||19801016||N||||B||672^Maria^Stream
+East^Christopher^CO^847337970||(758)779-5266x3034||001-662-982-6490x418||EN^^||M||NON||1730-3595||
+

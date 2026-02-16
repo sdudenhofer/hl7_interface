@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1721203||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||161510060||D 1||280372942||Roberts^Erica^^^^||Smith^Melanie^^^^||20020526||F||||B||6191^Mary^Bypass
+South^Daniellemouth^ID^738801113||500.757.0207x88180||+1-785-332-5526x247||EN^^||M||NON||1720-6885||
+

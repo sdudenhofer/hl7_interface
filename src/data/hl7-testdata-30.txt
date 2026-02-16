@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||4156706||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||354222530||D 1||475299125||Crawford^Jeremy^^^^||Arroyo^Joann^^^^||20000928||F||||B||74511^Matthew^Station^Apt.^407
+Jennifertown^PW^955706312||001-554-888-9893||702-378-4431x836||EN^^||M||NON||9490-1905||
+

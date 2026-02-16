@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3731917||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||674047058||D 1||523134541||Evans^Rachel^^^^||Cisneros^Tiffany^^^^||19940523||F||||B||919^Johnny^Crossroad
+East^John^OK^748863635||274-638-5256||(809)251-5892||EN^^||M||NON||6594-2342||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3358935||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||184096103||D 1||588205316||English^Daniel^^^^||Alexander^Emily^^^^||20060902||M||||B||53583^Nelson^Brook^Suite^741
+North^Benjamin^WY^957266558||416.376.4673||001-659-953-7515x4775||EN^^||M||NON||513-5234||
+

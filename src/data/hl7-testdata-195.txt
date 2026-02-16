@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||3562328||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||589879838||D 1||876093422||Dyer^Cody^^^^||Houston^Jessica^^^^||19930623||M||||B||19568^Tracey^Mountain
+Rogerbury^PW^418273947||001-611-818-6493x547||840-594-6084||EN^^||M||NON||2280-6426||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||1445601||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||408887658||D 1||147020379||Johnson^Kayla^^^^||Moreno^Elizabeth^^^^||19990501||F||||B||777^Flynn^Street
+Lake^Robertofort^MH^305603798||472.666.7565x3772||874.215.5569x3693||EN^^||M||NON||405-1082||
+

@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||5968112||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||834600177||D 1||425543967||Black^Taylor^^^^||Cox^Jody^^^^||19780107||N||||B||6666^Gardner^Prairie
+Port^Yvonne^MA^924478179||4582435207||517-810-9302x446||EN^^||M||NON||7407-8573||
+

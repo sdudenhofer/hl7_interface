@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||8115448||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||378391078||D 1||81520121||Lowery^Patricia^^^^||Tran^Wendy^^^^||20060316||N||||B||678^Wilson^Rue
+New^Crystalport^MH^634525288||217.898.5052x6849||525-298-8550||EN^^||M||NON||6957-6001||
+

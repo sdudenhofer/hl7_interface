@@ -1,0 +1,5 @@
+MSH||^~|&||EPIC||EPICADT||SMS||SMSADT||<bound method Provider.past_datetime of <faker.providers.date_time.en_US.Provider object at 0x7f0acb2c9010>>||SDUDENHOFER||ADT^A04||6296307||D||2.5
+EVN||20260211185407||||||||20260211185407
+PID||939270465||D 1||271720544||Greene^Roger^^^^||Hernandez^Karen^^^^||19440911||F||||B||PSC^4254^Box^5259
+APO^AA^512724737||840-691-7127x38334||+1-671-497-9424||EN^^||M||NON||3539-6590||
+
