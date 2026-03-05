@@ -3,7 +3,8 @@ import os
 import duckdb as db
 import pathlib
 from fastapi import FastAPI, WebSocket
-
+import asyncio
+T
 app = FastAPI()
 
 directory = pathlib.Path("./data")
@@ -11,7 +12,7 @@ directory = pathlib.Path("./data")
 @app.websocket("/ws")
 async def websocket_endpoint(websocket: WebSocket):
     await websocket.accept()
-    while true:
+    while True:
         for item in directory.iterdir():
             data = pd.read_csv(item, sep='|', header=None, engine="python")
             df = pd.DataFrame(data)
