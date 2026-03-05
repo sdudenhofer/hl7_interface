@@ -4,7 +4,6 @@ import duckdb as db
 import pathlib
 from fastapi import FastAPI, WebSocket
 import asyncio
-T
 app = FastAPI()
 
 directory = pathlib.Path("./data")
