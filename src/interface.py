@@ -2,10 +2,19 @@ import pandas as pd
 import os
 import duckdb as db
 import pathlib
+from fastapi import FastAPI, WebSocket
 
+app = FastAPI()
 
 directory = pathlib.Path("./data")
-for item in directory.iterdir():
-    data = pd.read_csv(item, sep='|', header=None, engine="python")
-    df = pd.DataFrame(data)
-    print(df)
+
+@app.websocket("/ws")
+async def websocket_endpoint(websocket: WebSocket):
+    await websocket.accept()
+    while true:
+        for item in directory.iterdir():
+            data = pd.read_csv(item, sep='|', header=None, engine="python")
+            df = pd.DataFrame(data)
+            json_data = df.to_json()
+            await websocket.send_json(json_data)
+            await asyncio.sleep(1)
