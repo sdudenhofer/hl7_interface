@@ -5,5 +5,5 @@ ___
 1) Clone the project.
 2) Run
     ```
-    uv init
+    uv sync
     ```
