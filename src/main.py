@@ -1,15 +1,12 @@
+import pathlib
 import random
 
-
-from fastapi import FastAPI, BackgroundTasks
+import pandas as pd
+from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
-import pathlib
-import os
-import pandas as pd
+
 from generate_data import event_type, generate_address, hl7_header, patient_ident
-import json
-from loguru import logger
 
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="static"), name="static")
