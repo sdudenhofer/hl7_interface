@@ -151,6 +151,7 @@ class Interface:
                     self._process(path, received_at)
 
     def _process(self, path: Path, received_at: datetime) -> None:
+        log = logger.bind(filename=path.name)
         raw, segments, info = None, [], {}
         try:
             raw = path.read_bytes()
@@ -165,12 +166,13 @@ class Interface:
         if not problems:
             try:
                 self._save(path.name, received_at, raw, info, segments, None)
+                log.info("{} processed ({})", path.name, info["message_type"])
                 return
             except duckdb.Error as e:
                 problems = [f"Could not store message: {e}"]
         error = "; ".join(problems)
-        logger.warning("{} failed: {}", path.name, error)
         self._save(path.name, received_at, raw, info, [], error)
+        log.warning("{} failed: {}", path.name, error)
 
     def _save(
         self,
