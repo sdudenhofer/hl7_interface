@@ -178,4 +178,7 @@ pyrightconfig.json
 # Skipping generated test data
 *.duckdb
 *.duckdb.wal
+
+# Received files may contain patient details
+/src/data/
 *env*

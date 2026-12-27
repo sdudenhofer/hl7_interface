@@ -11,6 +11,8 @@ from pathlib import Path
 import duckdb
 from loguru import logger
 
+from retention import RETENTION
+
 LOG_DIR = Path(__file__).parent.parent / "logs"
 FORMAT = "{time:YYYY-MM-DD HH:mm:ss.SSS ZZ} | {level: <8} | {name} | {message}"
 
@@ -72,8 +74,8 @@ def write_logs(directory: Path, db: duckdb.DuckDBPyConnection) -> Iterator[None]
             directory / "hl7_interface.log",
             format=FORMAT,
             level="INFO",
-            rotation="10 MB",
-            retention="30 days",
+            rotation="00:00",
+            retention=RETENTION,
             encoding="utf-8",
             diagnose=False,
         ),
@@ -88,6 +90,18 @@ def write_logs(directory: Path, db: duckdb.DuckDBPyConnection) -> Iterator[None]
         for sink in sinks:
             logger.remove(sink)
         connection.close()
+
+
+def delete_old_logs(db: duckdb.DuckDBPyConnection) -> None:
+    """Delete old entries from the database. Loguru deletes old log files itself, when it starts a new one."""
+    cutoff = datetime.now(UTC).replace(tzinfo=None) - RETENTION
+    connection = db.cursor()
+    try:
+        [(deleted,)] = connection.execute("DELETE FROM logs WHERE logged_at < ?", [cutoff]).fetchall()
+    finally:
+        connection.close()
+    if deleted:
+        logger.info("Deleted {} log entries older than {} days", deleted, RETENTION.days)
 
 
 def recent_logs(db: duckdb.DuckDBPyConnection, minutes: int, level: str | None = None) -> dict:

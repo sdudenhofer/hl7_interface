@@ -8,6 +8,8 @@ from pathlib import Path
 import duckdb
 from loguru import logger
 
+from retention import RETENTION
+
 DATA_DIR = Path(__file__).parent / "data"
 DATABASE = DATA_DIR / "hl7_interface.duckdb"
 FILE_PATTERN = "*.txt"
@@ -27,7 +29,7 @@ CREATE TABLE IF NOT EXISTS file_log (
     filename VARCHAR,
     received_at TIMESTAMP,  -- UTC, the file's modification time
     processed_at TIMESTAMP, -- UTC
-    status VARCHAR,         -- 'processed' or 'failed'
+    status VARCHAR,         -- 'processed', 'failed' or 'expired' (see delete_old_data)
     error VARCHAR,
     message_type VARCHAR,
     control_id VARCHAR,
@@ -95,6 +97,7 @@ def modified_at(path: Path) -> datetime:
 class Interface:
     def __init__(self, directory: Path = DATA_DIR, database: Path = DATABASE):
         self.directory = directory
+        directory.mkdir(parents=True, exist_ok=True)
         self.db = duckdb.connect(str(database))
         self.db.execute(SCHEMA)
         # A DuckDB connection can't be used by several threads at once.
@@ -107,7 +110,9 @@ class Interface:
 
     def _store_missing_raw(self) -> None:
         """Fill in raw data for files logged before it was stored, where that version is still on disk."""
-        missing = self.db.execute("SELECT filename, received_at FROM file_log WHERE raw IS NULL").fetchall()
+        missing = self.db.execute(
+            "SELECT filename, received_at FROM file_log WHERE raw IS NULL AND status <> 'expired'"
+        ).fetchall()
         for filename, received_at in missing:
             raw = self._read_from_disk(filename, received_at)
             if raw is not None:
@@ -127,18 +132,80 @@ class Interface:
                     pass
         return None
 
-    def _unprocessed(self) -> list[tuple[Path, datetime]]:
-        """Files with no log entry. A file overwritten under the same name counts as a new arrival."""
-        logged = set(self.db.execute("SELECT filename, received_at FROM file_log").fetchall())
+    def _files_on_disk(self) -> list[tuple[Path, datetime]]:
         found = []
         for path in self.directory.glob(FILE_PATTERN):
             try:
                 received_at = modified_at(path)
             except FileNotFoundError:
                 continue  # removed since the directory was listed
-            if (path.name, received_at) not in logged:
-                found.append((path, received_at))
+            found.append((path, received_at))
+        return found
+
+    def _unprocessed(self) -> list[tuple[Path, datetime]]:
+        """Files with no log entry. A file overwritten under the same name counts as a new arrival."""
+        logged = set(self.db.execute("SELECT filename, received_at FROM file_log").fetchall())
+        found = [
+            (path, received_at) for path, received_at in self._files_on_disk() if (path.name, received_at) not in logged
+        ]
         return sorted(found, key=lambda item: item[1])
+
+    def delete_old_data(self) -> None:
+        """Delete files processed longer ago than the retention period, and everything stored about them.
+
+        If a file can't be deleted, its name and time are kept with the status 'expired', because without them it
+        would look like a new file and be loaded again. Deleting it is tried again next time.
+        """
+        cutoff = utc_now() - RETENTION
+        with self.lock:
+            old = self.db.execute(
+                "SELECT filename, received_at, status FROM file_log WHERE processed_at < ?", [cutoff]
+            ).fetchall()
+            if not old:
+                return
+            gone, stuck = [], []
+            for name, received_at, status in old:
+                if self._delete_from_disk(name, received_at):
+                    gone.append((name, received_at))
+                elif status != "expired":
+                    stuck.append((name, received_at))
+            expired = sum(status != "expired" for _, _, status in old)
+
+            self.db.begin()
+            try:
+                self.db.execute(
+                    "DELETE FROM hl7_segments USING file_log WHERE hl7_segments.filename = file_log.filename"
+                    " AND hl7_segments.received_at = file_log.received_at AND file_log.processed_at < ?",
+                    [cutoff],
+                )
+                if gone:
+                    self.db.executemany("DELETE FROM file_log WHERE filename = ? AND received_at = ?", gone)
+                if stuck:
+                    self.db.executemany(
+                        "UPDATE file_log SET status = 'expired', error = NULL, message_type = NULL, control_id = NULL,"
+                        " raw = NULL WHERE filename = ? AND received_at = ?",
+                        stuck,
+                    )
+                self.db.commit()
+            except Exception:
+                self.db.rollback()
+                raise
+        for name, _ in stuck:
+            logger.bind(filename=name).error("{} is older than {} days but can't be deleted", name, RETENTION.days)
+        if expired:
+            logger.info("Deleted the data of {} files processed over {} days ago", expired, RETENTION.days)
+
+    def _delete_from_disk(self, filename: str, received_at: datetime) -> bool:
+        """Returns whether that version of the file is gone. A newer file with the same name is left alone."""
+        path = self.directory / filename
+        try:
+            if modified_at(path) == received_at:
+                path.unlink()
+        except FileNotFoundError:
+            pass
+        except OSError:
+            return False
+        return True
 
     def process_new_files(self) -> None:
         with self.lock:
@@ -226,7 +293,8 @@ class Interface:
         columns = ("filename", "received_at", "processed_at", "status", "error", "message_type", "control_id")
         with self.lock:
             rows = self.db.execute(
-                f"SELECT {', '.join(columns)} FROM file_log WHERE received_at >= ?", [since]
+                f"SELECT {', '.join(columns)} FROM file_log WHERE received_at >= ? AND status <> 'expired'",
+                [since],
             ).fetchall()
             waiting = self._unprocessed()
         files = [dict(zip(columns, row, strict=True)) for row in rows]
