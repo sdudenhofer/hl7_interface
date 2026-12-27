@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS users (
     username VARCHAR PRIMARY KEY,
     password_hash VARCHAR,
     must_change_password BOOLEAN, -- true while the password is a generated one
-    is_admin BOOLEAN,             -- may create users
+    is_admin BOOLEAN,             -- may manage users
     created_at TIMESTAMP          -- UTC
 );
 CREATE TABLE IF NOT EXISTS sessions (
@@ -137,6 +137,25 @@ class Accounts:
             raise AccountError(f"There is no user called {username}.")
         self._query("DELETE FROM sessions WHERE username = ?", normalize(username))
         return password
+
+    def remove_user(self, username: str, removed_by: str) -> None:
+        """Also ends the user's sessions.
+
+        Administrators can't remove themselves, so there is always one left. That is checked in the same statement as
+        the removal, in case two administrators remove each other at the same moment.
+        """
+        username = normalize(username)
+        if username == removed_by:
+            raise AccountError("You can't remove yourself.")
+        removed = self._query(
+            "DELETE FROM users WHERE username = ?"
+            " AND EXISTS (SELECT 1 FROM users WHERE username = ? AND is_admin) RETURNING username",
+            username,
+            removed_by,
+        )
+        if not removed:
+            raise AccountError(f"There is no user called {username}.")
+        self._query("DELETE FROM sessions WHERE username = ?", username)
 
     def users(self) -> list[User]:
         rows = self._query("SELECT username, must_change_password, is_admin FROM users ORDER BY username")

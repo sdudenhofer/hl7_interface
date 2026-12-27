@@ -1,7 +1,7 @@
 """Login, logout, password and user pages, and the check that keeps everything else behind them."""
 
 import time
-from typing import Annotated
+from typing import Annotated, Literal
 from urllib.parse import urlsplit
 
 from fastapi import APIRouter, Form, HTTPException, Request
@@ -162,12 +162,30 @@ def users_page(request: Request):
 
 
 @router.post("/users")
-def create_user(request: Request, username: Text = "", is_admin: Annotated[bool, Form()] = False):
+def manage_users(
+    request: Request,
+    action: Annotated[Literal["create", "reset", "remove"], Form()] = "create",
+    username: Text = "",
+    is_admin: Annotated[bool, Form()] = False,
+):
     _require_admin(request)
+    accounts, admin = request.app.state.accounts, request.state.user.username
     username = username.strip().lower()
+    password = None
     try:
-        password = request.app.state.accounts.create_user(username, is_admin)
+        if action == "create":
+            password = accounts.create_user(username, is_admin)
+            logger.info("{} created user {}", admin, username)
+        elif action == "reset":
+            if username == admin:
+                raise AccountError("Use the Password page to change your own password.")
+            password = accounts.reset_password(username)
+            logger.info("{} reset the password of {}", admin, username)
+        else:
+            accounts.remove_user(username, admin)
+            logger.info("{} removed user {}", admin, username)
     except AccountError as e:
-        return _users_page(request, 400, error=str(e), username=username)
-    logger.info("{} created user {}", request.state.user.username, username)
-    return _users_page(request, created=username, password=password)
+        # Keep what was typed in the form, but don't fill it in when a button in the list was used.
+        typed = username if action == "create" else ""
+        return _users_page(request, 400, error=str(e), username=typed)
+    return _users_page(request, done=action, name=username, password=password)

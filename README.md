@@ -21,9 +21,11 @@ ___
 Every page needs a login. Administrators can create users on the **Users** page. Each new user gets a temporary password,
 shown once, and has to change it when they first log in. Logins last 12 hours.
 
+Administrators can also reset another user's password or remove a user there. Both log that user out straight away.
+
 Until the first password is changed, each start of the app generates a new one.
 
-If an administrator forgets their password, stop the app and run this to get a new temporary one. If `admin`
+If no administrator can log in any more, stop the app and run this to get a new temporary one. If `admin`
 is the only user, the app shows the password in the console when you start it again.
 ```
 cd src

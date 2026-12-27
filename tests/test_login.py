@@ -230,3 +230,82 @@ def test_recovery_command(admin):
     password = accounts.recover(store, "admin").removeprefix("Temporary password: ")
     assert store.create_first_user() is None
     assert log_in(admin, "admin", password).status_code == 303
+
+
+@pytest.fixture
+def nurse(admin):
+    """A second user who has chosen their password and is logged in."""
+    password = admin.app.state.accounts.create_user("nurse.joy")
+    nurse = TestClient(main.app, follow_redirects=False)
+    log_in(nurse, "nurse.joy", password)
+    choose_password(nurse, password)
+    assert nurse.get("/").status_code == 200
+    return nurse
+
+
+def manage(client, action, username):
+    return client.post("/users", data={"action": action, "username": username})
+
+
+def test_reset_password(admin, nurse):
+    page = manage(admin, "reset", "nurse.joy").text
+    password = re.search(r"<code>(\S+)</code>", page)[1]
+    assert nurse.get("/").headers["location"] == "/login"
+    assert log_in(nurse, "nurse.joy", PASSWORD).status_code == 401
+    log_in(nurse, "nurse.joy", password)
+    assert nurse.get("/").headers["location"] == "/password"
+
+
+def test_remove_user(admin, nurse):
+    assert "Removed <b>nurse.joy</b>" in manage(admin, "remove", "nurse.joy").text
+    assert "nurse.joy" not in admin.get("/users").text
+    assert nurse.get("/").headers["location"] == "/login"
+    assert log_in(nurse, "nurse.joy", PASSWORD).status_code == 401
+
+
+def test_removed_username_can_be_used_again(admin, nurse):
+    manage(admin, "remove", "nurse.joy")
+    assert manage(admin, "create", "nurse.joy").status_code == 200
+    assert nurse.get("/").headers["location"] == "/login"  # the old session doesn't come back
+    assert log_in(nurse, "nurse.joy", PASSWORD).status_code == 401
+
+
+@pytest.mark.parametrize(
+    ("action", "username", "error"),
+    [
+        ("remove", "admin", "remove yourself"),
+        ("remove", " ADMIN ", "remove yourself"),
+        ("reset", "admin", "Use the Password page"),
+        ("remove", "nobody", "no user called nobody"),
+        ("reset", "nobody", "no user called nobody"),
+    ],
+)
+def test_refused_changes(admin, action, username, error):
+    response = manage(admin, action, username)
+    assert response.status_code == 400
+    assert error in response.text
+    assert admin.get("/").status_code == 200
+
+
+@pytest.mark.parametrize("action", ["reset", "remove"])
+def test_only_administrators_can_manage_users(admin, nurse, action):
+    assert manage(nurse, action, "admin").status_code == 403
+    assert admin.get("/").status_code == 200
+
+
+def test_administrators_removing_each_other_leaves_one(admin):
+    store = admin.app.state.accounts
+    store.create_user("boss", is_admin=True)
+    store.remove_user("boss", removed_by="admin")
+    with pytest.raises(accounts.AccountError):
+        store.remove_user("admin", removed_by="boss")  # was already on its way when boss was removed
+    assert [user.username for user in store.users()] == ["admin"]
+
+
+def test_user_changes_are_logged_without_passwords(admin, nurse, tmp_path):
+    password = re.search(r"<code>(\S+)</code>", manage(admin, "reset", "nurse.joy").text)[1]
+    manage(admin, "remove", "nurse.joy")
+    text = (tmp_path / "logs" / "hl7_interface.log").read_text()
+    assert "admin reset the password of nurse.joy" in text
+    assert "admin removed user nurse.joy" in text
+    assert password not in text
