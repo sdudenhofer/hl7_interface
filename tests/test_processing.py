@@ -116,3 +116,9 @@ def test_database_from_before_raw_data_is_upgraded(tmp_path, receive):
     path.unlink()
     assert hl7.raw_file("a.txt", received_at) == VALID.encode()
     hl7.close()
+
+
+def test_data_directory_is_created(tmp_path):
+    hl7 = Interface(tmp_path / "data", tmp_path / "data" / "test.duckdb")
+    assert (tmp_path / "data").is_dir()
+    hl7.close()

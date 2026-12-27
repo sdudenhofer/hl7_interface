@@ -15,7 +15,10 @@ ___
     ```
 4) Open http://127.0.0.1:8000 and log in. The first time, the console shows the username and a generated password, and
    you are asked to choose your own.
-5) Visit `/generate_data` to create test files.
+5) Visit `/generate_data` to create test files, or copy the sample files from the project folder:
+    ```
+    cp samples/*.txt src/data/
+    ```
 
 ## Users
 Every page needs a login. Administrators can create users on the **Users** page. Each new user gets a temporary password,
@@ -55,11 +58,23 @@ the separator itself counts as MSH-1, so MSH-n is `fields[n - 1]`.
 
 Run a single uvicorn worker: DuckDB allows only one process to write to the database.
 
+## Automatic deletion
+On startup and every hour, the app permanently deletes:
+
+- files in `src/data` that it processed more than 30 days ago
+- everything stored about those files, including their raw contents and status
+- log entries older than 30 days
+
+Change `RETENTION` in `src/retention.py` to keep data for longer or shorter.
+
+**Don't keep the only copy of a file in `src/data`.** Files the app hasn't processed are never deleted, and copies of the
+database, such as backups, are not touched.
+
 ## Logs
 The app logs each file it processes, failures with their reason, and errors in the app itself. Logs go to two places:
 
-- `logs/hl7_interface.log`. A new file is started every 10 MB, and old ones are deleted after 30 days.
-- The `logs` table in the DuckDB database, which is never cleaned up. Times are in UTC, and `filename` is the HL7 file
+- `logs/hl7_interface.log`. A new file is started every day, and old ones are deleted after 30 days.
+- The `logs` table in the DuckDB database, also kept for 30 days. Times are in UTC, and `filename` is the HL7 file
   an entry is about.
 
 The **Logs** page of the dashboard shows the newest 500 entries from the table for the chosen time range and level.

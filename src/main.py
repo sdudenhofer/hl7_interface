@@ -16,10 +16,11 @@ from accounts import FIRST_USERNAME, Accounts
 from auth import LoginAttempts, require_login, router
 from generate_data import generate_message
 from interface import Interface
-from logs import LOG_DIR, recent_logs, write_logs
+from logs import LOG_DIR, delete_old_logs, recent_logs, write_logs
 from pages import BASE_DIR, templates
 
 POLL_SECONDS = 5
+CLEANUP_SECONDS = 60 * 60
 MAX_MINUTES = 7 * 24 * 60
 
 Minutes = Annotated[int, Query(ge=1, le=MAX_MINUTES)]
@@ -32,6 +33,16 @@ async def poll_for_files(hl7: Interface):
         except Exception:
             logger.exception("Processing pass failed, will retry")
         await asyncio.sleep(POLL_SECONDS)
+
+
+async def delete_old_data(hl7: Interface):
+    while True:
+        try:
+            await asyncio.to_thread(hl7.delete_old_data)
+            await asyncio.to_thread(delete_old_logs, hl7.db)
+        except Exception:
+            logger.exception("Deleting old data failed, will retry")
+        await asyncio.sleep(CLEANUP_SECONDS)
 
 
 def announce_first_password(password: str) -> None:
@@ -53,9 +64,13 @@ async def lifespan(app: FastAPI):
         announce_first_password(first_password)
     with write_logs(LOG_DIR, app.state.hl7.db):
         logger.info("Started, watching {}", app.state.hl7.directory)
-        poller = asyncio.create_task(poll_for_files(app.state.hl7))
+        tasks = [
+            asyncio.create_task(poll_for_files(app.state.hl7)),
+            asyncio.create_task(delete_old_data(app.state.hl7)),
+        ]
         yield
-        poller.cancel()
+        for task in tasks:
+            task.cancel()
         logger.info("Stopped")
     app.state.accounts.close()
     app.state.hl7.close()
