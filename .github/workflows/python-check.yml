@@ -18,3 +18,16 @@ jobs:
         run: ruff check --output-format=github .
       - name: Run tests
         run: uv run --frozen pytest
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the containers
+        run: HL7_UID=$(id -u) HL7_GID=$(id -g) docker compose up -d --build --wait
+      - name: Check the login page over HTTPS
+        run: |
+          docker compose cp nginx:/etc/nginx/certs/cert.pem cert.pem
+          curl --fail --silent --show-error --cacert cert.pem https://localhost/login | grep "Log in"
+      - name: Show logs
+        if: failure()
+        run: docker compose logs

@@ -180,5 +180,8 @@ pyrightconfig.json
 *.duckdb.wal
 
 # Received files may contain patient details
-/src/data/
+/src/data/*
+!/src/data/.gitkeep
+/logs/*
+!/logs/.gitkeep
 *env*

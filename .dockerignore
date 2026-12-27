@@ -1,0 +1,8 @@
+# Only what the image needs. Received files, the database and logs must never end up in it.
+*
+!pyproject.toml
+!uv.lock
+!src
+src/data
+**/__pycache__
+!docker/nginx
