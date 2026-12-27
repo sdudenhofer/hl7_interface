@@ -42,3 +42,13 @@ quote-style = "double"
 [tool.dagster]
 module_name = "hl7pipeline.definitions"
 code_location_name = "hl7pipeline"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
