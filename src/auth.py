@@ -150,14 +150,14 @@ def _users_page(request: Request, status: int = 200, **values):
     return templates.TemplateResponse(request, "users.html", values, status)
 
 
-def _require_admin(request: Request) -> None:
+def require_admin(request: Request) -> None:
     if not request.state.user.is_admin:
-        raise HTTPException(403, "Only administrators can manage users.")
+        raise HTTPException(403, "Only administrators can open this page.")
 
 
 @router.get("/users")
 def users_page(request: Request):
-    _require_admin(request)
+    require_admin(request)
     return _users_page(request)
 
 
@@ -168,7 +168,7 @@ def manage_users(
     username: Text = "",
     is_admin: Annotated[bool, Form()] = False,
 ):
-    _require_admin(request)
+    require_admin(request)
     accounts, admin = request.app.state.accounts, request.state.user.username
     username = username.strip().lower()
     password = None

@@ -287,6 +287,15 @@ class Interface:
             return row[0]
         return self._read_from_disk(filename, received_at)  # still waiting to be processed
 
+    def segments(self, filename: str, received_at: datetime) -> list[tuple[str, list[str]]]:
+        """The name and fields of each stored segment, in order. Empty unless the file was processed."""
+        received_at = received_at.astimezone(UTC).replace(tzinfo=None)
+        with self.lock:
+            return self.db.execute(
+                "SELECT segment, fields FROM hl7_segments WHERE filename = ? AND received_at = ? ORDER BY line_number",
+                [filename, received_at],
+            ).fetchall()
+
     def recent_files(self, minutes: int) -> list[dict]:
         """Files received in the last `minutes`, newest first, including those still waiting to be processed."""
         since = utc_now() - timedelta(minutes=minutes)

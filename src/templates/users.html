@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}Users{% endblock %}
-{% block head %}<script src="/static/users.js" type="module"></script>{% endblock %}
+{% block head %}<script src="/static/confirm.js" type="module"></script>{% endblock %}
 {% block content %}
     <div class="narrow">
       {% if done %}
@@ -23,7 +23,7 @@
         <label>Username
           <input name="username" value="{{ username }}" autocomplete="off" autocapitalize="none" maxlength="32" required>
         </label>
-        <label class="check"><input name="is_admin" type="checkbox" value="true"> Administrator (can manage users)</label>
+        <label class="check"><input name="is_admin" type="checkbox" value="true"> Administrator (can manage users and mappings)</label>
         <button>Create user</button>
       </form>
     </div>

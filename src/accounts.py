@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS users (
     username VARCHAR PRIMARY KEY,
     password_hash VARCHAR,
     must_change_password BOOLEAN, -- true while the password is a generated one
-    is_admin BOOLEAN,             -- may manage users
+    is_admin BOOLEAN,             -- may manage users and mappings
     created_at TIMESTAMP          -- UTC
 );
 CREATE TABLE IF NOT EXISTS sessions (

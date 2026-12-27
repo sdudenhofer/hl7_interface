@@ -3,14 +3,25 @@ import { cell, row, showText, startPage, viewCell } from "./page.js";
 const LABELS = { processed: "✓ Processed", failed: "✕ Failed", waiting: "… Waiting" };
 const TONES = { processed: "good", failed: "bad", waiting: "muted" };
 
-async function loadRaw(file) {
+// `read` turns the response into the text to show, as { content } or { message }.
+async function load(kind, file, read) {
   const query = new URLSearchParams({ filename: file.filename, received_at: file.received_at });
-  const response = await fetch(`/api/files/raw?${query}`);
+  const response = await fetch(`/api/files/${kind}?${query}`);
   if (response.status === 404) return { message: (await response.json()).detail };
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return read(response);
+}
+
+async function readRaw(response) {
   // HL7 ends lines with a bare carriage return, which browsers don't show as a line break.
   const content = (await response.text()).replace(/\r\n?/g, "\n");
   return content ? { content } : { message: "This file is empty." };
+}
+
+async function readMapped(response) {
+  const mapped = await response.json();
+  if (!mapped.length) return { message: "There are no mappings yet. Administrators can add them on the Mappings page." };
+  return { content: mapped.map(({ name, values }) => `${name}: ${values.join(", ") || "–"}`).join("\n") };
 }
 
 function fileRow(file) {
@@ -20,7 +31,13 @@ function fileRow(file) {
     cell(new Date(file.received_at).toLocaleString()),
     cell(file.message_type),
     cell(file.control_id),
-    viewCell(`View raw data for ${file.filename}`, () => showText(file.filename, () => loadRaw(file))),
+    viewCell(`View raw data for ${file.filename}`, () => showText(file.filename, () => load("raw", file, readRaw))),
+    // Only valid messages can be mapped.
+    file.status === "processed"
+      ? viewCell(`View mapped data for ${file.filename}`, () =>
+          showText(file.filename, () => load("mapped", file, readMapped)),
+        )
+      : cell(""),
     cell(file.error),
   );
 }

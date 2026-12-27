@@ -45,7 +45,8 @@ def admin(client, first_password):
 
 def test_every_route_needs_a_login(client):
     paths = [route.path for route in main.app.routes if getattr(route, "methods", None)]
-    assert {"/", "/logs", "/users", "/api/files", "/api/files/raw", "/api/logs", "/docs", "/openapi.json"} <= {*paths}
+    pages = {"/", "/logs", "/mappings", "/users", "/docs", "/openapi.json"}
+    assert pages | {"/api/files", "/api/files/raw", "/api/files/mapped", "/api/logs"} <= {*paths}
     for path in paths:
         response = client.get(path)
         if path == "/login":
@@ -187,7 +188,10 @@ def test_admin_creates_user_who_must_change_password(admin):
     assert user.get("/").status_code == 200
     # not an administrator
     assert "/users" not in user.get("/").text
+    assert "/mappings" not in user.get("/").text
     assert user.get("/users").status_code == 403
+    assert user.get("/mappings").status_code == 403
+    assert user.post("/mappings", data={"name": "Sex", "source": "PID-8"}).status_code == 403
     assert user.post("/users", data={"username": "friend", "is_admin": "true"}).status_code == 403
 
 
