@@ -9,7 +9,7 @@ def generate_address():
     # Generating random addresses for random HL7 data
     old_add = fake.address()
     new_add = old_add.replace(' ', '^')
-    add1 = new_add.replace('\\n', '^')
+    add1 = new_add.replace('\n', '^')
     address = add1.replace(',', '')
     return address
 
@@ -58,7 +58,7 @@ def patient_ident(address):
     patient_sex = str(random.choice(sex)) + "||"
     alias = "||"
     race = 'B||'
-    patient_address = address
+    patient_address = address + "||"
     county_code = str(random.randint(1111, 9999)) + "||"
     home_phone = str(fake.phone_number()) + "||"
     bus_phone = str(fake.phone_number()) + "||"
