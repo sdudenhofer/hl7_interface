@@ -1,12 +1,10 @@
 import asyncio
-import pathlib
 import random
 import sys
 from contextlib import asynccontextmanager
 from datetime import datetime
 from typing import Annotated, Literal
 
-import pandas as pd
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
@@ -120,12 +118,3 @@ async def generate_data(request: Request):
         count += 1
     logger.info("Generated {} test files", count)
     return "files Generated"
-
-
-@app.get("/interface")
-async def interface():
-    directory = pathlib.Path("./data")
-    for item in directory.iterdir():
-        data = pd.read_csv(item, sep='|', header=None, engine="python")
-        df = pd.DataFrame(data)
-        return df
