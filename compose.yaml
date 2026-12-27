@@ -1,0 +1,47 @@
+name: hl7-interface
+
+x-common: &common
+  restart: unless-stopped
+  security_opt: ["no-new-privileges:true"]
+  logging:
+    options: { max-size: 10m, max-file: "3" }
+
+services:
+  app:
+    <<: *common
+    build: .
+    user: "${HL7_UID:-1000}:${HL7_GID:-1000}" # must be able to write to the folders below
+    cap_drop: [ALL]
+    environment:
+      TZ: ${TZ:-UTC}
+    volumes:
+      - ./src/data:/app/src/data
+      - ./logs:/app/logs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/login')"]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      start_interval: 2s
+
+  nginx:
+    <<: *common
+    build: docker/nginx
+    environment:
+      HL7_HOSTNAME: ${HL7_HOSTNAME:-localhost}
+    ports:
+      # Only this computer can connect, unless HL7_BIND says otherwise.
+      - "${HL7_BIND:-127.0.0.1}:${HL7_PORT:-443}:443"
+    volumes:
+      - certs:/etc/nginx/certs
+    depends_on:
+      app: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--no-check-certificate", "-O", "/dev/null", "https://127.0.0.1/login"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      start_interval: 2s
+
+volumes:
+  certs:

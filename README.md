@@ -20,6 +20,44 @@ ___
     cp samples/*.txt src/data/
     ```
 
+## Docker
+Runs the app behind nginx with HTTPS. From the project folder:
+```
+docker compose up -d --build --wait
+docker compose logs app
+```
+The second command shows the first password. Then open https://localhost. Stop everything with `docker compose down`.
+
+`src/data` and `logs` on your computer are used directly, so existing users and data carry over, and received files still
+go in `src/data`. Don't run the app outside Docker at the same time, because only one of them can open the database.
+
+### Certificate
+nginx makes its own certificate the first time it starts, so browsers warn that they don't recognize it. The connection
+is encrypted either way. To get rid of the warning, save the certificate and add it to your browser or system as trusted:
+```
+docker compose cp nginx:/etc/nginx/certs/cert.pem hl7-cert.pem
+```
+It lasts 397 days. A restart with `docker compose restart nginx` within the last 30 days renews it, and the new one has
+to be trusted again.
+
+To use a certificate of your own instead:
+```
+docker compose cp my-cert.pem nginx:/etc/nginx/certs/cert.pem
+docker compose cp my-key.pem nginx:/etc/nginx/certs/key.pem
+docker compose restart nginx
+```
+
+### Settings
+Put these in a file called `.env` next to `compose.yaml`, then run `docker compose up -d` again.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `HL7_BIND` | `127.0.0.1` | `0.0.0.0` lets other computers connect |
+| `HL7_HOSTNAME` | `localhost` | Name or IPv4 address others use to reach it, for the certificate |
+| `HL7_PORT` | `443` | HTTPS port |
+| `HL7_UID`, `HL7_GID` | `1000` | Owner of `src/data` and `logs`. See `id -u` and `id -g` |
+| `TZ` | `UTC` | Time zone for log files, such as `America/Chicago` |
+
 ## Users
 Every page needs a login. Administrators can create users on the **Users** page. Each new user gets a temporary password,
 shown once, and has to change it when they first log in. Logins last 12 hours.
@@ -34,8 +72,14 @@ is the only user, the app shows the password in the console when you start it ag
 cd src
 uv run python accounts.py USERNAME
 ```
+With Docker:
+```
+docker compose stop app
+docker compose run --rm app python accounts.py USERNAME
+docker compose start app
+```
 
-Passwords are sent as typed, so use HTTPS if the app is reachable from other machines.
+Passwords are sent as typed, so use the Docker setup, which has HTTPS, if other machines can reach the app.
 
 ## Dashboard
 Shows the files received in the last 30 minutes (adjustable up to 7 days) and refreshes every 5 seconds.
