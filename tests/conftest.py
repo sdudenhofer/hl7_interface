@@ -3,6 +3,7 @@ import time
 
 import pytest
 
+import accounts
 from interface import Interface
 
 VALID = (
@@ -10,6 +11,11 @@ VALID = (
     "EVN|A01|20261227120000\r"
     "PID|1||77^^^EPIC^MR||Hansen^Jessica\r"
 )
+
+
+@pytest.fixture(autouse=True)
+def fast_password_hashing(monkeypatch):
+    monkeypatch.setattr(accounts, "SCRYPT_COST", 2)
 
 
 @pytest.fixture

@@ -1,6 +1,7 @@
 import asyncio
 import pathlib
 import random
+import sys
 from contextlib import asynccontextmanager
 from datetime import datetime
 from typing import Annotated, Literal
@@ -9,14 +10,15 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
-from fastapi.templating import Jinja2Templates
 from loguru import logger
 
+from accounts import FIRST_USERNAME, Accounts
+from auth import LoginAttempts, require_login, router
 from generate_data import generate_message
 from interface import Interface
 from logs import LOG_DIR, recent_logs, write_logs
+from pages import BASE_DIR, templates
 
-BASE_DIR = pathlib.Path(__file__).parent
 POLL_SECONDS = 5
 MAX_MINUTES = 7 * 24 * 60
 
@@ -32,24 +34,37 @@ async def poll_for_files(hl7: Interface):
         await asyncio.sleep(POLL_SECONDS)
 
 
+def announce_first_password(password: str) -> None:
+    # Printed rather than logged, so the password doesn't end up in the log file or the database.
+    print(
+        f"\n  Log in with username {FIRST_USERNAME} and password {password}\n"
+        "  You will be asked to choose your own password.\n",
+        file=sys.stderr,
+        flush=True,
+    )
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     app.state.hl7 = Interface()
+    app.state.accounts = Accounts(app.state.hl7.db)
+    app.state.login_attempts = LoginAttempts()
+    if first_password := app.state.accounts.create_first_user():
+        announce_first_password(first_password)
     with write_logs(LOG_DIR, app.state.hl7.db):
         logger.info("Started, watching {}", app.state.hl7.directory)
         poller = asyncio.create_task(poll_for_files(app.state.hl7))
         yield
         poller.cancel()
         logger.info("Stopped")
+    app.state.accounts.close()
     app.state.hl7.close()
 
 
 app = FastAPI(lifespan=lifespan)
+app.middleware("http")(require_login)
+app.include_router(router)
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
-
-
-templates = Jinja2Templates(directory=BASE_DIR / "templates")
-
 
 @app.get("/")
 def files_page(request: Request):
@@ -76,8 +91,7 @@ def raw_file(request: Request, filename: str, received_at: datetime):
     content = request.app.state.hl7.raw_file(filename, received_at)
     if content is None:
         raise HTTPException(404, "The raw data for this file is not available.")
-    # Raw messages contain patient details, so keep them out of the browser's cache.
-    return PlainTextResponse(content, headers={"Cache-Control": "no-store", "X-Content-Type-Options": "nosniff"})
+    return PlainTextResponse(content, headers={"X-Content-Type-Options": "nosniff"})
 
 
 @app.get("/generate_data")

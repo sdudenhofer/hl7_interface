@@ -13,7 +13,24 @@ ___
     cd src
     uv run uvicorn main:app
     ```
-4) Open http://127.0.0.1:8000 for the dashboard. Visit `/generate_data` to create test files.
+4) Open http://127.0.0.1:8000 and log in. The first time, the console shows the username and a generated password, and
+   you are asked to choose your own.
+5) Visit `/generate_data` to create test files.
+
+## Users
+Every page needs a login. Administrators can create users on the **Users** page. Each new user gets a temporary password,
+shown once, and has to change it when they first log in. Logins last 12 hours.
+
+Until the first password is changed, each start of the app generates a new one.
+
+If an administrator forgets their password, stop the app and run this to get a new temporary one. If `admin`
+is the only user, the app shows the password in the console when you start it again.
+```
+cd src
+uv run python accounts.py USERNAME
+```
+
+Passwords are sent as typed, so use HTTPS if the app is reachable from other machines.
 
 ## Dashboard
 Shows the files received in the last 30 minutes (adjustable up to 7 days) and refreshes every 5 seconds.

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Users{% endblock %}
+{% block content %}
+    <div class="narrow">
+      <h2>New user</h2>
+      {% if created %}
+      <div class="created" role="status">
+        <p>Created <b>{{ created }}</b>. Give them this temporary password:</p>
+        <code>{{ password }}</code>
+        <p>It won't be shown again. They will choose their own when they log in.</p>
+      </div>
+      {% endif %}
+      {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+      <form class="fields" method="post">
+        <label>Username
+          <input name="username" value="{{ username }}" autocomplete="off" autocapitalize="none" maxlength="32" required>
+        </label>
+        <label class="check"><input name="is_admin" type="checkbox" value="true"> Administrator (can create users)</label>
+        <button>Create user</button>
+      </form>
+    </div>
+
+    <h2>Users</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Username</th><th scope="col">Role</th><th scope="col">Password</th></tr>
+        </thead>
+        <tbody>
+          {% for account in users %}
+          <tr>
+            <td>{{ account.username }}</td>
+            <td>{{ "Administrator" if account.is_admin else "User" }}</td>
+            <td>{{ "Temporary, not changed yet" if account.must_change_password else "Set by user" }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+{% endblock %}

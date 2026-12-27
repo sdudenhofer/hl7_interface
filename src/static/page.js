@@ -103,6 +103,8 @@ export function startPage({ url, view, noun, reloadOnFilter = false }) {
     const request = ++latestRequest;
     try {
       const response = await fetch(url(minutes, filter));
+      // Logged out, or a new password is needed: the server redirects to the right page.
+      if (response.status === 401 || response.status === 403) return location.assign("/");
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const result = await response.json();
       if (request !== latestRequest) return; // a newer request has replaced this one
