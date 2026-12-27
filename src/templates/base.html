@@ -1,3 +1,7 @@
+{% set user = request.state.user %}
+{% macro link(path, name) %}
+        <a href="{{ path }}" {% if request.url.path == path %}aria-current="page"{% endif %}>{{ name }}</a>
+{% endmacro %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,55 +10,32 @@
   <title>{% block title %}{% endblock %} · HL7 interface</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="/static/page.css">
-  <script src="/static/{% block script %}{% endblock %}" type="module"></script>
+  {% block head %}{% endblock %}
 </head>
 <body>
   <header>
     <div class="brand">
       <h1>HL7 interface</h1>
+      {% if user and not user.must_change_password %}
       <nav aria-label="Pages">
-        <a href="/" {% if request.url.path == "/" %}aria-current="page"{% endif %}>Files</a>
-        <a href="/logs" {% if request.url.path == "/logs" %}aria-current="page"{% endif %}>Logs</a>
+        {{ link("/", "Files") }}
+        {{ link("/logs", "Logs") }}
+        {% if user.is_admin %}{{ link("/users", "Users") }}{% endif %}
+        {{ link("/password", "Password") }}
       </nav>
+      {% endif %}
     </div>
-    <form id="window">
-      <label for="minutes">{{ self.title() }} from the last</label>
-      <input id="minutes" type="number" min="1" max="{{ max_minutes }}" step="1" value="30" required>
-      <span>minutes</span>
-      <span class="presets">
-        <button type="button" data-minutes="30">30 min</button>
-        <button type="button" data-minutes="60">1 hour</button>
-        <button type="button" data-minutes="240">4 hours</button>
-        <button type="button" data-minutes="1440">24 hours</button>
-        <button type="button" data-minutes="10080">7 days</button>
-      </span>
+    {% if user %}
+    <form class="account" method="post" action="/logout">
+      <span>{{ user.username }}</span>
+      <button>Log out</button>
     </form>
+    {% endif %}
   </header>
 
   <main>
-    <div class="filters" role="group" aria-label="Filter">
-      {% block filters %}{% endblock %}
-    </div>
-    <p id="problem" role="alert" hidden></p>
-    <p id="note" hidden></p>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>{% block columns %}{% endblock %}</tr>
-        </thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-    <p id="empty">Loading…</p>
+    {% block content %}{% endblock %}
   </main>
 
-  <dialog id="text" aria-labelledby="text-title">
-    <div class="dialog-header">
-      <h2 id="text-title"></h2>
-      <form method="dialog"><button>Close</button></form>
-    </div>
-    <p id="text-message" role="status"></p>
-    <pre id="text-content" tabindex="0" aria-labelledby="text-title"></pre>
-  </dialog>
 </body>
 </html>

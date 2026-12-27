@@ -13,6 +13,8 @@ import main
 from interface import Interface
 from logs import recent_logs, write_logs
 
+PASSWORD = "a long enough password"
+
 
 @pytest.fixture
 def client(tmp_path, monkeypatch):
@@ -20,6 +22,10 @@ def client(tmp_path, monkeypatch):
     monkeypatch.setattr(main, "LOG_DIR", tmp_path / "logs")
     monkeypatch.setattr(main, "POLL_SECONDS", 0.05)
     with TestClient(main.app) as client:
+        accounts = client.app.state.accounts
+        temporary = accounts.reset_password("admin")
+        accounts.change_password("admin", temporary, PASSWORD, PASSWORD)
+        client.post("/login", data={"username": "admin", "password": PASSWORD})
         yield client
 
 
@@ -45,7 +51,7 @@ def test_logs_page_data(client, receive):
         if result["entries"]:
             break
         time.sleep(0.05)
-    assert result["counts"] == {"all": 2, "info": 1, "warning": 1, "error": 0}
+    assert result["counts"] == {"all": 3, "info": 2, "warning": 1, "error": 0}
     [entry] = result["entries"]
     assert entry["message"] == "bad.txt failed: File does not start with an MSH segment"
     assert client.get("/api/logs", params={"level": "nonsense"}).status_code == 422
@@ -77,7 +83,7 @@ def test_logs_go_to_file_and_database(client, tmp_path, receive):
     receive("bad.txt", VALID.replace("|42|", "||"))
     for _ in range(100):
         rows = client.app.state.hl7.db.cursor().execute("SELECT level, filename, message FROM logs").fetchall()
-        if len(rows) >= 3:
+        if {"good.txt", "bad.txt"} <= {filename for _, filename, _ in rows}:
             break
         time.sleep(0.05)
     text = (tmp_path / "logs" / "hl7_interface.log").read_text()
