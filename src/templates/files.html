@@ -1,6 +1,12 @@
 {% extends "table.html" %}
 {% block title %}Files{% endblock %}
 {% block script %}files.js{% endblock %}
+{% block tools %}
+    <div class="tools">
+      <button id="generate" type="button">Generate test data</button>
+      <span id="generated" role="status"></span>
+    </div>
+{% endblock %}
 {% block filters %}
       <button type="button" data-filter="all">All <b>–</b></button>
       <button type="button" data-filter="processed">Processed <b>–</b></button>

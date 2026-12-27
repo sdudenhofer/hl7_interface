@@ -15,7 +15,7 @@ ___
     ```
 4) Open http://127.0.0.1:8000 and log in. The first time, the console shows the username and a generated password, and
    you are asked to choose your own.
-5) Visit `/generate_data` to create test files, or copy the sample files from the project folder:
+5) Select **Generate test data** on the Files page to create up to 1000 test files, or copy the sample files from the project folder:
     ```
     cp samples/*.txt src/data/
     ```

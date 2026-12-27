@@ -42,7 +42,7 @@ function fileRow(file) {
   );
 }
 
-startPage({
+const refresh = startPage({
   noun: "files",
   url: (minutes) => `/api/files?minutes=${minutes}`,
   view(files, filter) {
@@ -50,4 +50,25 @@ startPage({
     for (const file of files) counts[file.status]++;
     return { counts, rows: files.filter((file) => filter === "all" || file.status === filter).map(fileRow) };
   },
+});
+
+const generate = document.querySelector("#generate");
+const generated = document.querySelector("#generated");
+
+generate.addEventListener("click", async () => {
+  generate.disabled = true;
+  generated.textContent = "Generating…";
+  try {
+    const response = await fetch("/api/generate_data", { method: "POST" });
+    // Logged out, or a new password is needed: the server redirects to the right page.
+    if (response.status === 401 || response.status === 403) return location.assign("/");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const { count } = await response.json();
+    generated.textContent = `Generated ${count} test ${count === 1 ? "file" : "files"}.`;
+    refresh();
+  } catch {
+    generated.textContent = "Can't generate test data. Try again.";
+  } finally {
+    generate.disabled = false;
+  }
 });

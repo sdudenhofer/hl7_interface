@@ -48,8 +48,8 @@ def test_time_range_limits(client, minutes):
 
 def test_generate_data(client, monkeypatch):
     monkeypatch.setattr(main.random, "randint", lambda low, high: 1111)
-    client.get("/generate_data")
-    assert len(client.get("/api/files").json()) == 1112
+    assert client.post("/api/generate_data").json() == {"count": 1111}
+    assert len(client.get("/api/files").json()) == 1111
 
 
 def test_logs_go_to_file_and_database(client, tmp_path, receive):
