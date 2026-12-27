@@ -57,7 +57,11 @@ def test_every_route_needs_a_login(client):
             assert (response.status_code, response.headers["location"]) == (303, "/login"), path
     posts = [route.path for route in main.app.routes if isinstance(route, APIRoute) and "POST" in route.methods]
     for path in {*posts} - {"/login"}:
-        assert client.post(path).headers["location"] == "/login"
+        response = client.post(path)
+        if path.startswith("/api/"):
+            assert response.status_code == 401
+        else:
+            assert response.headers["location"] == "/login"
 
 
 def test_made_up_session_is_refused(client):

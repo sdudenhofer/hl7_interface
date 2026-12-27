@@ -123,14 +123,12 @@ def mapped_file(request: Request, filename: str, received_at: datetime):
     ]
 
 
-@app.get("/generate_data")
-async def generate_data(request: Request):
-    number = random.randint(1, 999)
-    count = 0
-    while count <= number:
+@app.post("/api/generate_data")
+def generate_data(request: Request):
+    count = random.randint(1, 1000)
+    for number in range(count):
         # Written as bytes so the carriage returns HL7 requires are kept as they are.
-        path = request.app.state.hl7.directory / f"hl7-testdata-{count}.txt"
+        path = request.app.state.hl7.directory / f"hl7-testdata-{number}.txt"
         path.write_bytes(generate_message().encode())
-        count += 1
-    logger.info("Generated {} test files", count)
-    return "files Generated"
+    logger.info("{} generated {} test files", request.state.user.username, count)
+    return {"count": count}

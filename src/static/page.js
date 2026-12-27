@@ -72,6 +72,7 @@ dialog.addEventListener("click", (event) => {
  * - view(data, filter): returns { counts, rows, note } to show
  * - noun: what the rows are called when there are none
  * - reloadOnFilter: whether the server does the filtering
+ * Returns a function that refreshes the table right away.
  */
 export function startPage({ url, view, noun, reloadOnFilter = false }) {
   const input = $("#minutes");
@@ -163,4 +164,5 @@ export function startPage({ url, view, noun, reloadOnFilter = false }) {
   input.value = new URLSearchParams(location.search).get("minutes") ?? 30;
   setMinutes(input.checkValidity() ? input.valueAsNumber : 30);
   setInterval(refresh, REFRESH_MS);
+  return refresh;
 }
