@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Mappings{% endblock %}
+{% block head %}<script src="/static/confirm.js" type="module"></script>{% endblock %}
+{% block content %}
+    <div class="narrow">
+      {% if done %}<div class="done" role="status"><p>{{ done }}</p></div>{% endif %}
+      {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+      <h2>{{ "Edit " ~ original if original else "New mapping" }}</h2>
+      <form class="fields" method="post" action="/mappings">
+        <input type="hidden" name="original" value="{{ original }}">
+        <label>Name
+          <input name="name" value="{{ name }}" autocomplete="off" maxlength="{{ max_name_length }}" required>
+          <span class="hint">What to call the value, such as Last name</span>
+        </label>
+        <label>HL7 field
+          <input name="source" value="{{ source }}" autocomplete="off" autocapitalize="characters" required>
+          <span class="hint">Segment-field, then component and subcomponent if needed: PID-8, PID-5.1 or PID-3.4.1</span>
+        </label>
+        <label>Translations (optional)
+          <textarea name="translations" rows="4">
+{{ translations }}</textarea>
+          <span class="hint">One per line, such as M = Male. Other values are shown as they are.</span>
+        </label>
+        <div class="actions">
+          <button>{{ "Save changes" if original else "Add mapping" }}</button>
+          {% if original %}<a href="/mappings">Cancel</a>{% endif %}
+        </div>
+      </form>
+    </div>
+
+    <h2>Mappings</h2>
+    {% if mappings %}
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Name</th><th scope="col">HL7 field</th><th scope="col">Translations</th><th scope="col">Actions</th></tr>
+        </thead>
+        <tbody>
+          {% for mapping in mappings %}
+          <tr>
+            <td>{{ mapping.name }}</td>
+            <td>{{ mapping.source }}</td>
+            <td class="lines">{{ mapping.translations_text }}</td>
+            <td>
+              <form class="actions" method="post" action="/mappings">
+                <a href="/mappings?edit={{ mapping.name | urlencode }}" aria-label="Edit {{ mapping.name }}">Edit</a>
+                <input type="hidden" name="name" value="{{ mapping.name }}">
+                <button class="link danger" name="action" value="remove"
+                  data-confirm="Remove the mapping {{ mapping.name }}?"
+                  aria-label="Remove {{ mapping.name }}">Remove</button>
+              </form>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <p>There are no mappings yet.</p>
+    {% endif %}
+{% endblock %}

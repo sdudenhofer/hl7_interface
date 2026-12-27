@@ -20,7 +20,10 @@
       <nav aria-label="Pages">
         {{ link("/", "Files") }}
         {{ link("/logs", "Logs") }}
-        {% if user.is_admin %}{{ link("/users", "Users") }}{% endif %}
+        {% if user.is_admin %}
+        {{ link("/mappings", "Mappings") }}
+        {{ link("/users", "Users") }}
+        {% endif %}
         {{ link("/password", "Password") }}
       </nav>
       {% endif %}

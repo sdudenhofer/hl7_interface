@@ -5,37 +5,11 @@ import time
 
 import duckdb
 import pytest
-from conftest import VALID
-from fastapi.testclient import TestClient
+from conftest import VALID, wait_for_file
 
 import logs
 import main
-from interface import Interface
 from logs import recent_logs, write_logs
-
-PASSWORD = "a long enough password"
-
-
-@pytest.fixture
-def client(tmp_path, monkeypatch):
-    monkeypatch.setattr(main, "Interface", lambda: Interface(tmp_path, tmp_path / "test.duckdb"))
-    monkeypatch.setattr(main, "LOG_DIR", tmp_path / "logs")
-    monkeypatch.setattr(main, "POLL_SECONDS", 0.05)
-    with TestClient(main.app) as client:
-        accounts = client.app.state.accounts
-        temporary = accounts.reset_password("admin")
-        accounts.change_password("admin", temporary, PASSWORD, PASSWORD)
-        client.post("/login", data={"username": "admin", "password": PASSWORD})
-        yield client
-
-
-def wait_for_file(client, status: str) -> dict:
-    for _ in range(100):
-        files = client.get("/api/files").json()
-        if files and files[0]["status"] == status:
-            return files[0]
-        time.sleep(0.05)
-    pytest.fail(f"No {status} file appeared")
 
 
 @pytest.mark.parametrize(("path", "script"), [("/", "files.js"), ("/logs", "logs.js")])

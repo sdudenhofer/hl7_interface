@@ -15,6 +15,8 @@ from auth import LoginAttempts, require_login, router
 from generate_data import generate_message
 from interface import Interface
 from logs import LOG_DIR, delete_old_logs, recent_logs, write_logs
+from mappings import Mappings
+from mappings import router as mappings_router
 from pages import BASE_DIR, templates
 
 POLL_SECONDS = 5
@@ -57,6 +59,7 @@ def announce_first_password(password: str) -> None:
 async def lifespan(app: FastAPI):
     app.state.hl7 = Interface()
     app.state.accounts = Accounts(app.state.hl7.db)
+    app.state.mappings = Mappings(app.state.hl7.db)
     app.state.login_attempts = LoginAttempts()
     if first_password := app.state.accounts.create_first_user():
         announce_first_password(first_password)
@@ -70,6 +73,7 @@ async def lifespan(app: FastAPI):
         for task in tasks:
             task.cancel()
         logger.info("Stopped")
+    app.state.mappings.close()
     app.state.accounts.close()
     app.state.hl7.close()
 
@@ -77,6 +81,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(lifespan=lifespan)
 app.middleware("http")(require_login)
 app.include_router(router)
+app.include_router(mappings_router)
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
 @app.get("/")
@@ -105,6 +110,17 @@ def raw_file(request: Request, filename: str, received_at: datetime):
     if content is None:
         raise HTTPException(404, "The raw data for this file is not available.")
     return PlainTextResponse(content, headers={"X-Content-Type-Options": "nosniff"})
+
+
+@app.get("/api/files/mapped")
+def mapped_file(request: Request, filename: str, received_at: datetime):
+    segments = request.app.state.hl7.segments(filename, received_at)
+    if not segments:
+        raise HTTPException(404, "The mapped data for this file is not available.")
+    return [
+        {"name": mapping.name, "source": mapping.source, "values": mapping.apply(segments)}
+        for mapping in request.app.state.mappings.all()
+    ]
 
 
 @app.get("/generate_data")
