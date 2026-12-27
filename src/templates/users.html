@@ -1,21 +1,29 @@
 {% extends "base.html" %}
 {% block title %}Users{% endblock %}
+{% block head %}<script src="/static/users.js" type="module"></script>{% endblock %}
 {% block content %}
     <div class="narrow">
-      <h2>New user</h2>
-      {% if created %}
-      <div class="created" role="status">
-        <p>Created <b>{{ created }}</b>. Give them this temporary password:</p>
+      {% if done %}
+      <div class="done" role="status">
+        {% if done == "remove" %}
+        <p>Removed <b>{{ name }}</b>.</p>
+        {% else %}
+        <p>
+          {{ "Created" if done == "create" else "Reset the password of" }} <b>{{ name }}</b>.
+          Give them this temporary password:
+        </p>
         <code>{{ password }}</code>
         <p>It won't be shown again. They will choose their own when they log in.</p>
+        {% endif %}
       </div>
       {% endif %}
       {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+      <h2>New user</h2>
       <form class="fields" method="post">
         <label>Username
           <input name="username" value="{{ username }}" autocomplete="off" autocapitalize="none" maxlength="32" required>
         </label>
-        <label class="check"><input name="is_admin" type="checkbox" value="true"> Administrator (can create users)</label>
+        <label class="check"><input name="is_admin" type="checkbox" value="true"> Administrator (can manage users)</label>
         <button>Create user</button>
       </form>
     </div>
@@ -24,7 +32,7 @@
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th scope="col">Username</th><th scope="col">Role</th><th scope="col">Password</th></tr>
+          <tr><th scope="col">Username</th><th scope="col">Role</th><th scope="col">Password</th><th scope="col">Actions</th></tr>
         </thead>
         <tbody>
           {% for account in users %}
@@ -32,6 +40,21 @@
             <td>{{ account.username }}</td>
             <td>{{ "Administrator" if account.is_admin else "User" }}</td>
             <td>{{ "Temporary, not changed yet" if account.must_change_password else "Set by user" }}</td>
+            <td>
+              {% if account.username == request.state.user.username %}
+              This is you
+              {% else %}
+              <form class="actions" method="post">
+                <input type="hidden" name="username" value="{{ account.username }}">
+                <button class="link" name="action" value="reset"
+                  data-confirm="Reset the password of {{ account.username }}? They will be logged out."
+                  aria-label="Reset password of {{ account.username }}">Reset password</button>
+                <button class="link danger" name="action" value="remove"
+                  data-confirm="Remove {{ account.username }}? They will be logged out and can't log in again."
+                  aria-label="Remove {{ account.username }}">Remove</button>
+              </form>
+              {% endif %}
+            </td>
           </tr>
           {% endfor %}
         </tbody>
