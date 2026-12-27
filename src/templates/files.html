@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Files{% endblock %}
+{% block script %}files.js{% endblock %}
+{% block filters %}
+      <button type="button" data-filter="all">All <b>–</b></button>
+      <button type="button" data-filter="processed">Processed <b>–</b></button>
+      <button type="button" data-filter="failed">Failed <b>–</b></button>
+      <button type="button" data-filter="waiting">Waiting <b>–</b></button>
+{% endblock %}
+{% block columns %}
+            <th scope="col">Status</th>
+            <th scope="col">File</th>
+            <th scope="col">Received</th>
+            <th scope="col">Type</th>
+            <th scope="col">Control ID</th>
+            <th scope="col">Raw data</th>
+            <th scope="col">Reason for failure</th>
+{% endblock %}

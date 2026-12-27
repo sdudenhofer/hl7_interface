@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Logs{% endblock %}
+{% block script %}logs.js{% endblock %}
+{% block filters %}
+      <button type="button" data-filter="all">All <b>–</b></button>
+      <button type="button" data-filter="info">Info <b>–</b></button>
+      <button type="button" data-filter="warning">Warnings <b>–</b></button>
+      <button type="button" data-filter="error">Errors <b>–</b></button>
+{% endblock %}
+{% block columns %}
+            <th scope="col">Level</th>
+            <th scope="col">Time</th>
+            <th scope="col">Source</th>
+            <th scope="col">Error trace</th>
+            <th scope="col">Message</th>
+{% endblock %}

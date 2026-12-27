@@ -35,3 +35,20 @@ In `hl7_segments`, `fields[n]` is field n of the segment, so `fields[5]` of a PI
 the separator itself counts as MSH-1, so MSH-n is `fields[n - 1]`.
 
 Run a single uvicorn worker: DuckDB allows only one process to write to the database.
+
+## Logs
+The app logs each file it processes, failures with their reason, and errors in the app itself. Logs go to two places:
+
+- `logs/hl7_interface.log`. A new file is started every 10 MB, and old ones are deleted after 30 days.
+- The `logs` table in the DuckDB database, which is never cleaned up. Times are in UTC, and `filename` is the HL7 file
+  an entry is about.
+
+The **Logs** page of the dashboard shows the newest 500 entries from the table for the chosen time range and level.
+
+Logs contain file names but not message contents. DuckDB lets only one process open the database for writing, so stop the
+app before querying the table from another program.
+
+## Tests
+```
+uv run pytest
+```

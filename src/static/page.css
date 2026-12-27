@@ -7,6 +7,7 @@
   --selected: light-dark(#e8edf2, #2a3139);
   --accent: light-dark(#0b62a8, #6cb4f0);
   --good: light-dark(#17683a, #6fcf97);
+  --warn: light-dark(#8a5300, #f0b860);
   --bad: light-dark(#b3261e, #ff9088);
 }
 
@@ -33,6 +34,12 @@ header {
 
 h1 { margin: 0; font-size: 22px; }
 
+.brand { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+nav { display: flex; gap: 16px; }
+nav a { padding: 4px 0; border-bottom: 2px solid transparent; color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--text); }
+nav a[aria-current] { border-color: var(--accent); color: var(--text); font-weight: 600; }
+
 form, .presets, .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 
 input, button {
@@ -55,6 +62,7 @@ button[aria-pressed="true"] { background: var(--selected); border-color: var(--a
 .filters b { margin-left: 4px; font-variant-numeric: tabular-nums; }
 
 #problem { margin: 0 0 16px; color: var(--bad); }
+#note { margin: 0 0 16px; color: var(--muted); }
 #empty { padding: 32px 12px; color: var(--muted); text-align: center; }
 
 .table-wrap { overflow-x: auto; }
@@ -62,7 +70,7 @@ table { width: 100%; border-collapse: collapse; }
 th, td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 th { color: var(--muted); font-size: 13px; font-weight: 600; white-space: nowrap; }
 td { font-variant-numeric: tabular-nums; white-space: nowrap; }
-td:last-child { min-width: 260px; white-space: normal; }
+td:last-child { min-width: 260px; white-space: normal; overflow-wrap: anywhere; }
 
 .link { min-height: 0; padding: 0; border: 0; border-radius: 2px; color: var(--accent); text-decoration: underline; }
 .link:hover { background: none; text-decoration-thickness: 2px; }
@@ -80,8 +88,8 @@ dialog[open] { display: flex; flex-direction: column; gap: 16px; }
 dialog::backdrop { background: rgb(0 0 0 / 50%); }
 .dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .dialog-header h2 { margin: 0; font-size: 18px; overflow-wrap: anywhere; }
-#raw-message { margin: 0; color: var(--muted); }
-#raw-content {
+#text-message { margin: 0; color: var(--muted); }
+#text-content {
   margin: 0;
   padding: 12px;
   overflow: auto;
@@ -93,6 +101,7 @@ dialog::backdrop { background: rgb(0 0 0 / 50%); }
 }
 
 .status { font-weight: 600; }
-.status.processed { color: var(--good); }
-.status.failed { color: var(--bad); }
-.status.waiting { color: var(--muted); }
+.status.good { color: var(--good); }
+.status.bad { color: var(--bad); }
+.status.muted { color: var(--muted); }
+.status.warn { color: var(--warn); }
